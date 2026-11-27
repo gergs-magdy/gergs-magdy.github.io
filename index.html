@@ -641,9 +641,7 @@ function applyLang(lang){
   document.documentElement.setAttribute('lang', lang);
   document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
   document.getElementById('langToggle').textContent = lang === 'ar' ? 'EN' : 'ع';
-  document.title = lang === 'ar'
-    ? 'مهندس جرجس مجدي | أخصائي تكنولوجيا معلومات ومصمم جرافيك'
-    : 'Eng. Gergs Magdy | IT Specialist & Graphic Designer';
+  document.title = 'جرجس مجدي | Eng. Gergs Magdy | IT Specialist, Excel & Word Expert';
   document.querySelectorAll('[data-en]').forEach(function(el){
     var v = el.getAttribute('data-' + lang);
     if (v !== null) el.innerHTML = v;
