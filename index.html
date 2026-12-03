@@ -7,6 +7,9 @@
 <meta name="description" content="مهندس جرجس مجدي (Eng. Gergs Magdy) - IT Specialist, Excel &amp; Word expert, data entry and office work. إعداد وتنسيق ملفات إكسل ووورد، تقارير، إدخال بيانات، دعم فني وتصميم جرافيك في مصر.">
 <meta name="keywords" content="Gergs Magdy, Eng. Gergs Magdy, Gergs, Girgs Magdy, Girgs, Gerges Magdy, Gerges, Garages Magdy, Girgis Magdy, Girgis, Gergis Magdy, Gergis, gargs magdi, Gergs Magdi, Girgs Magdi, Gargas Magdy, Grgs Magdy, مهندس جرجس مجدي, المهندس جرجس مجدي, م. جرجس مجدي, جرجس مجدي, جرجس, IT Specialist Egypt, Graphic Designer Egypt, Data Entry Specialist, Website Development, App Development, أخصائي تكنولوجيا معلومات, مصمم جرافيك, تكنولوجيا, تكنولوجيا المعلومات, IT Specialist, Graphic Designer, مطور مواقع, Web Developer, Data Entry, إدخال بيانات, دعم فني, IT Support Egypt, شبكات, Networks">
 <meta name="author" content="Eng. Gergs Magdy">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://zimqgsyjmjruisymumxj.supabase.co https://*.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b1120">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://gergs-magdy.github.io/">
 <meta property="og:type" content="profile">
@@ -79,7 +82,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232563eb%22/%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%237c3aed%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2306b6d4%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg%20transform%3D%22translate%28-6%2C4%29%20scale%281.32%29%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M27%2014%20L23.5%2010.5%20H14.5%20L11%2014%20V30%20L14.5%2033.5%20H23.5%20L27%2030%20V25.5%20H20%22/%3E%3Cpath%20d%3D%22M33%2033.5%20V13%20L41%2022%20L49%2013%20V33.5%22/%3E%3Cpath%20d%3D%22M27%2014%20L33%208%20H38%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-6%2C4%29%20scale%281.32%29%22%20fill%3D%22url%28%23g%29%22%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%228%22%20r%3D%222.4%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2225.5%22%20r%3D%222.4%22/%3E%3Ccircle%20cx%3D%2233%22%20cy%3D%2233.5%22%20r%3D%222.4%22/%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2233.5%22%20r%3D%222.4%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --primary:#2563eb; --secondary:#0ea5e9; --accent:#06b6d4;
@@ -429,10 +432,20 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 .step{transition:transform .3s}.step:hover{transform:translateY(-6px)}.step:hover .step-ic{background:var(--neon);color:#052e2b}
 @media(max-width:860px){.b-wide{grid-column:auto}}
 .b-wide .btn{white-space:nowrap;flex-shrink:0}
+/* accessibility + polish */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.skip{position:fixed;top:-60px;inset-inline-start:12px;z-index:300;background:#0b1120;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,.logo:focus-visible{outline:3px solid var(--neon2);outline-offset:3px;border-radius:10px}
+html{scroll-padding-top:76px}
+:root:not([data-theme="dark"]) section .sec-head .eyebrow{color:color-mix(in srgb,var(--sec) 45%,#0b1120)}
+@media(max-width:380px){.container{width:90%}.hero h1,.hero .name{font-size:2.1rem}.picker{padding:22px 16px}.b{padding:24px 20px}.avail-in{gap:12px}}
+img,svg{max-width:100%}
 
 </style>
 </head>
 <body>
+<a class="skip" href="#about" data-en="Skip to content" data-ar="تخطي للمحتوى">Skip to content</a>
 <div id="progress"></div>
 <div id="glow" aria-hidden="true"></div>
 
@@ -455,7 +468,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
         <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
-      <button class="icon-btn hamburger" id="hamburger" aria-label="Menu">
+      <button class="icon-btn hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
     </div>
@@ -708,7 +721,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
       </div>
       <div class="t-item reveal">
         <span class="t-tag" data-en="Class of 2024" data-ar="دفعة 2024">Class of 2024</span>
-        <h3 data-en="Bachelor's in IT &amp; Education - Faculty of Specific Education" data-ar="بكالوريوس تكنولوجيا المعلومات والتعليم - كلية التربية النوعية">Bachelor's in IT &amp; Education - Faculty of Specific Education</h3>
+        <h3 data-en="Bachelor's, Faculty of Specific Education (IT &amp; Educational Technology)" data-ar="بكالوريوس تكنولوجيا المعلومات والتعليم - كلية التربية النوعية">Bachelor's, Faculty of Specific Education (IT &amp; Educational Technology)</h3>
         <p data-en="Zagazig University, Class of 2024." data-ar="جامعة الزقازيق، دفعة 2024.">Zagazig University, Class of 2024.</p>
       </div>
     </div>
@@ -773,11 +786,12 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
       <div class="form-card reveal">
         <h3 data-en="Send Me a Message" data-ar="أرسل لي رسالة">Send Me a Message</h3>
         <p data-en="Fill in the form and your message will reach me directly." data-ar="املأ النموذج وستصلني رسالتك مباشرة.">Fill in the form and your message will reach me directly.</p>
-        <form id="contactForm">
+        <form id="contactForm" autocomplete="on">
+          <div class="hp" aria-hidden="true"><label for="cf-site">Website</label><input id="cf-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           <label for="cf-name" data-en="Your Name" data-ar="اسمك">Your Name</label>
-          <input id="cf-name" type="text" required data-en-ph="Enter your name" data-ar-ph="اكتب اسمك" placeholder="Enter your name">
+          <input id="cf-name" type="text" required maxlength="80" autocomplete="name" data-en-ph="Enter your name" data-ar-ph="اكتب اسمك" placeholder="Enter your name">
           <label for="cf-msg" data-en="Your Message" data-ar="رسالتك">Your Message</label>
-          <textarea id="cf-msg" rows="4" required data-en-ph="How can I help you?" data-ar-ph="كيف أقدر أساعدك؟" placeholder="How can I help you?"></textarea>
+          <textarea id="cf-msg" rows="4" required maxlength="2000" data-en-ph="How can I help you?" data-ar-ph="كيف أقدر أساعدك؟" placeholder="How can I help you?"></textarea>
           <button class="btn btn-primary" type="submit" id="cf-btn">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
             <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
@@ -871,7 +885,7 @@ applyLang(LANG);
 // Mobile nav
 (function(){
   var btn = document.getElementById('hamburger'), links = document.getElementById('navLinks');
-  btn.addEventListener('click', function(){ links.classList.toggle('open'); });
+  btn.addEventListener('click', function(){ btn.setAttribute('aria-expanded', links.classList.toggle('open') ? 'true' : 'false'); });
   links.addEventListener('click', function(e){ if (e.target.tagName === 'A') links.classList.remove('open'); });
 })();
 
@@ -901,12 +915,20 @@ applyLang(LANG);
 })();
 
 // Contact form: save to database first, show confirmation, then open WhatsApp
+var FORM_T0 = Date.now();
 document.getElementById('contactForm').addEventListener('submit', function(e){
   e.preventDefault();
   var form = this;
-  var name = document.getElementById('cf-name').value.trim();
-  var msg = document.getElementById('cf-msg').value.trim();
+  var name = document.getElementById('cf-name').value.trim().slice(0, 80);
+  var msg = document.getElementById('cf-msg').value.trim().slice(0, 2000);
   if (!name || !msg) return;
+  var hp = document.getElementById('cf-site').value;
+  var tooFast = (Date.now() - FORM_T0) < 3000;
+  var last = parseInt(localStorage.getItem('gm-last-msg') || '0', 10);
+  var st = document.getElementById('cf-status');
+  if (hp || tooFast) { st.className = 'cf-status ok'; st.textContent = LANG === 'ar' ? 'تم استلام رسالتك ✅' : 'Message received ✅'; if (tooFast && !hp) { st.className = 'cf-status err'; st.textContent = LANG === 'ar' ? 'استنى ثواني وجرب تاني' : 'Please wait a few seconds and try again'; } return; }
+  if (Date.now() - last < 30000) { st.className = 'cf-status err'; st.textContent = LANG === 'ar' ? 'بعتّ رسالة من لحظات، استنى شوية قبل رسالة جديدة' : 'You just sent a message. Please wait a bit before sending another.'; return; }
+  localStorage.setItem('gm-last-msg', String(Date.now()));
   var status = document.getElementById('cf-status');
   var btn = document.getElementById('cf-btn');
   btn.disabled = true;
