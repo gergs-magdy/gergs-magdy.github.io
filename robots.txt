@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /Gerges-Magdy-CV.pdf
 Sitemap: https://gergs-magdy.github.io/sitemap.xml
