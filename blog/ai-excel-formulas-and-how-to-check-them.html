@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Using AI to Write Excel Formulas, and How to Check Them | Eng. Gergs Magdy</title>
+<meta name="description" content="How to ask an AI tool for an Excel formula, and a simple 4-step check so a wrong answer never reaches your client&#x27;s sheet.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://gergs-magdy.github.io/blog/ai-excel-formulas-and-how-to-check-them.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Using AI to Write Excel Formulas, and How to Check Them">
+<meta property="og:description" content="How to ask an AI tool for an Excel formula, and a simple 4-step check so a wrong answer never reaches your client&#x27;s sheet.">
+<meta property="og:url" content="https://gergs-magdy.github.io/blog/ai-excel-formulas-and-how-to-check-them.html">
+<meta property="og:image" content="https://gergs-magdy.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Using AI to Write Excel Formulas, and How to Check Them","alternativeHeadline":"استخدام الذكاء الاصطناعي في كتابة معادلات إكسل، وإزاي تتأكد إنها صح","datePublished":"2026-12-03","inLanguage":["en","ar"],"author":{"@id":"https://gergs-magdy.github.io/#person"},"mainEntityOfPage":"https://gergs-magdy.github.io/blog/ai-excel-formulas-and-how-to-check-them.html","image":"https://gergs-magdy.github.io/og-image.png"}</script>
+<script>window.T={en:"Using AI to Write Excel Formulas, and How to Check Them",ar:"استخدام الذكاء الاصطناعي في كتابة معادلات إكسل، وإزاي تتأكد إنها صح"};</script>
+</head>
+<body>
+<div id="progress"></div>
+<header><div class="container nav">
+<a href="../index.html" class="logo"><svg class="gm-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="gmbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs><g transform="translate(-6,4) scale(1.32)" fill="none" stroke="url(#gmg)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M27 14 L23.5 10.5 H14.5 L11 14 V30 L14.5 33.5 H23.5 L27 30 V25.5 H20"/><path d="M33 33.5 V13 L41 22 L49 13 V33.5"/><path d="M27 14 L33 8 H38"/></g><g transform="translate(-6,4) scale(1.32)" fill="url(#gmg)"><circle cx="38" cy="8" r="2.4"/><circle cx="20" cy="25.5" r="2.4"/><circle cx="33" cy="33.5" r="2.4"/><circle cx="49" cy="33.5" r="2.4"/></g></svg><span>Gergs Magdy</span></a>
+<ul class="nav-links">
+<li><a href="../index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+<li><a href="../index.html#services" data-en="Services" data-ar="خدماتي">Services</a></li>
+<li><a href="index.html" class="active" data-en="Blog" data-ar="المدونة">Blog</a></li>
+<li><a href="../index.html#contact" data-en="Contact" data-ar="تواصل معي">Contact</a></li>
+</ul>
+<div class="nav-actions">
+<button class="icon-btn" id="langToggle" aria-label="Switch language">ع</button>
+<button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><span class="moon-icon">&#9790;</span><span class="sun-icon">&#9728;</span></button>
+</div></div></header>
+<main class="container wrap">
+<a class="back" href="index.html" data-en="&larr; All articles" data-ar="&rarr; كل المقالات">&larr; All articles</a>
+<article>
+<h1 data-en="Using AI to Write Excel Formulas, and How to Check Them" data-ar="استخدام الذكاء الاصطناعي في كتابة معادلات إكسل، وإزاي تتأكد إنها صح">Using AI to Write Excel Formulas, and How to Check Them</h1>
+<p class="meta"><span data-en="By Eng. Gergs Magdy" data-ar="بقلم م. جرجس مجدي">By Eng. Gergs Magdy</span> &middot; 2026-12-03 &middot; <span data-en="5 min read" data-ar="5 دقايق قراءة">5 min read</span></p>
+<div class="body" id="art" data-en="&lt;p&gt;AI chat tools are good at one thing office workers need every day: turning a plain sentence into an Excel formula. They can also give you a formula that looks right and is wrong. Here is a way to use them and stay safe.&lt;/p&gt;
+&lt;h2&gt;1. Describe the sheet, not just the goal&lt;/h2&gt;
+&lt;p&gt;Say which column holds what. Weak: &quot;sum the sales.&quot; Better: &quot;Column A has the date, column B the product name, column C the amount. I want the total of column C for the product &#x27;Pens&#x27; in March.&quot; The more exact you are about columns and where the data starts, the better the formula.&lt;/p&gt;
+&lt;h2&gt;2. Tell it your Excel version and settings&lt;/h2&gt;
+&lt;p&gt;Newer functions such as XLOOKUP, FILTER and TEXTJOIN exist only in newer Excel (2021 and Microsoft 365, and TEXTJOIN from 2019). If you use an older version, say so and ask for a formula that works there, for example INDEX with MATCH. Also, on some computers Excel expects a semicolon between arguments instead of a comma: &lt;code&gt;=SUMIFS(C:C;B:B;&quot;Pens&quot;)&lt;/code&gt;. If a pasted formula gives an error, try swapping commas for semicolons.&lt;/p&gt;
+&lt;h2&gt;3. Test it on three rows you can check by hand&lt;/h2&gt;
+&lt;p&gt;Before you apply the formula to 5,000 rows, pick three rows, work out the answer yourself with a calculator and compare. Include one odd row: an empty cell, a number stored as text, or a date typed in a different format. Most wrong formulas fail on exactly these.&lt;/p&gt;
+&lt;h2&gt;4. Look for the usual traps&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;b&gt;Numbers stored as text:&lt;/b&gt; the cell looks like a number but does not add up. Fix it with Data &amp;gt; Text to Columns, or multiply by 1.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Extra spaces:&lt;/b&gt; &quot;Pens &quot; does not match &quot;Pens&quot;. Clean with &lt;code&gt;=TRIM(B2)&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ranges that stop too early:&lt;/b&gt; check that the formula reaches the last row.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Hidden rows and filters:&lt;/b&gt; SUM counts hidden rows. &lt;code&gt;SUBTOTAL(109;range)&lt;/code&gt; skips rows hidden by a filter.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;Ask the AI to explain the formula&lt;/h2&gt;
+&lt;p&gt;After you get it, write: &quot;Explain this formula part by part.&quot; If you cannot follow the explanation, do not use the formula on client work. You are responsible for the numbers, not the tool.&lt;/p&gt;
+&lt;h2&gt;A quick example&lt;/h2&gt;
+&lt;p&gt;Names with messy spacing and capitals sit in column A and you want them tidy in column B. Ask: &quot;Column A has full names with extra spaces and mixed capitalization. Give me a formula for column B that trims the spaces and capitalizes each word.&quot; You should get something like &lt;code&gt;=PROPER(TRIM(A2))&lt;/code&gt;. Test it on three names, then fill it down.&lt;/p&gt;
+&lt;h2&gt;Keep client data out of the prompt&lt;/h2&gt;
+&lt;p&gt;You rarely need to paste real data. Describe the structure, or paste three rows with the names and numbers changed. More on this in &lt;a href=&quot;what-not-to-paste-into-ai-tools.html&quot;&gt;What Not to Paste Into AI Tools at Work&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;When to ask for help&lt;/h2&gt;
+&lt;p&gt;If the sheet is large, feeds a report, or has formulas nobody understands anymore, it is worth having it cleaned and checked properly. That is part of the Excel and data-entry work I do. For more formulas, see &lt;a href=&quot;excel-formulas-that-save-hours.html&quot;&gt;5 Excel Formulas That Save Hours Every Week&lt;/a&gt;.&lt;/p&gt;" data-ar="&lt;p&gt;أدوات الذكاء الاصطناعي كويسة في حاجة بنحتاجها كل يوم في الشغل: تحويل جملة عادية لمعادلة إكسل. وممكن كمان تدّيك معادلة شكلها صح وهي غلط. دي طريقة تستفيد منها وتفضل آمن.&lt;/p&gt;
+&lt;h2&gt;١. اوصف الشيت مش الهدف بس&lt;/h2&gt;
+&lt;p&gt;قول كل عمود فيه إيه. مش كفاية: «اجمع المبيعات». الأحسن: «عمود A فيه التاريخ، وB اسم المنتج، وC المبلغ. عايز مجموع عمود C لمنتج &quot;أقلام&quot; في شهر مارس». كل ما كنت أدق في الأعمدة وبداية البيانات، المعادلة بتطلع أحسن.&lt;/p&gt;
+&lt;h2&gt;٢. قوله نسخة إكسل عندك&lt;/h2&gt;
+&lt;p&gt;دوال زي XLOOKUP وFILTER وTEXTJOIN موجودة بس في إكسل الأحدث (2021 وMicrosoft 365، وTEXTJOIN من 2019). لو نسختك أقدم، قول كده واطلب معادلة تشتغل عليها، مثلًا INDEX مع MATCH. وكمان في بعض الأجهزة إكسل بيطلب فاصلة منقوطة بدل الفاصلة: &lt;code&gt;=SUMIFS(C:C;B:B;&quot;Pens&quot;)&lt;/code&gt;. لو لصقت معادلة وطلع خطأ، جرّب تبدّل الفواصل بفاصلة منقوطة.&lt;/p&gt;
+&lt;h2&gt;٣. جرّبها على ٣ صفوف تحسبهم بإيدك&lt;/h2&gt;
+&lt;p&gt;قبل ما تطبق المعادلة على ٥٠٠٠ صف، اختار ٣ صفوف، احسب الناتج بنفسك بالآلة الحاسبة وقارن. ضيف صف غريب: خلية فاضية، أو رقم متخزن كنص، أو تاريخ مكتوب بشكل مختلف. أغلب المعادلات الغلط بتقع في الحالات دي.&lt;/p&gt;
+&lt;h2&gt;٤. دوّر على المشاكل المعتادة&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;b&gt;أرقام متخزنة كنص:&lt;/b&gt; الخلية شكلها رقم بس مش بتتجمع. الحل Data &amp;gt; Text to Columns أو اضرب في ١.&lt;/li&gt;&lt;li&gt;&lt;b&gt;مسافات زيادة:&lt;/b&gt; &quot;أقلام &quot; مش هتطابق &quot;أقلام&quot;. نضّفها بـ &lt;code&gt;=TRIM(B2)&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;نطاق بيقف بدري:&lt;/b&gt; اتأكد إن المعادلة بتوصل لآخر صف.&lt;/li&gt;&lt;li&gt;&lt;b&gt;صفوف مخفية وفلاتر:&lt;/b&gt; SUM بتحسب الصفوف المخفية، أما &lt;code&gt;SUBTOTAL(109;النطاق)&lt;/code&gt; فبتتخطى الصفوف اللي الفلتر أخفاها.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;اطلب منه يشرح المعادلة&lt;/h2&gt;
+&lt;p&gt;بعد ما تاخد المعادلة اكتب: «اشرح المعادلة دي جزء جزء». لو مفهمتش الشرح، متستخدمهاش في شغل عميل. إنت المسؤول عن الأرقام، مش الأداة.&lt;/p&gt;
+&lt;h2&gt;مثال سريع&lt;/h2&gt;
+&lt;p&gt;عندك أسماء بمسافات وحروف مبعترة في عمود A وعايزها مرتبة في B. اسأل: «عمود A فيه أسماء كاملة بمسافات زيادة وحروف مختلطة. عايز معادلة لعمود B تشيل المسافات الزيادة وتخلي أول حرف من كل كلمة كبير». المفروض تاخد حاجة زي &lt;code&gt;=PROPER(TRIM(A2))&lt;/code&gt;. جرّبها على ٣ أسماء وبعدين اسحبها لتحت.&lt;/p&gt;
+&lt;h2&gt;متحطش بيانات العميل في الطلب&lt;/h2&gt;
+&lt;p&gt;غالبًا مش محتاج تلصق بيانات حقيقية. اوصف الشكل، أو الصق ٣ صفوف بعد تغيير الأسماء والأرقام. التفاصيل في مقال &lt;a href=&quot;what-not-to-paste-into-ai-tools.html&quot;&gt;إيه اللي متلصقوش في أدوات الذكاء الاصطناعي في الشغل&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;إمتى تطلب مساعدة&lt;/h2&gt;
+&lt;p&gt;لو الشيت كبير، أو بيطلّع تقرير، أو فيه معادلات محدش فاهمها، يستاهل يتنضف ويتراجع صح. ده جزء من شغل الإكسل وإدخال البيانات اللي بعمله. ولمعادلات أكتر شوف &lt;a href=&quot;excel-formulas-that-save-hours.html&quot;&gt;٥ معادلات إكسل بتوفر ساعات كل أسبوع&lt;/a&gt;.&lt;/p&gt;"><p>AI chat tools are good at one thing office workers need every day: turning a plain sentence into an Excel formula. They can also give you a formula that looks right and is wrong. Here is a way to use them and stay safe.</p>
+<h2>1. Describe the sheet, not just the goal</h2>
+<p>Say which column holds what. Weak: "sum the sales." Better: "Column A has the date, column B the product name, column C the amount. I want the total of column C for the product 'Pens' in March." The more exact you are about columns and where the data starts, the better the formula.</p>
+<h2>2. Tell it your Excel version and settings</h2>
+<p>Newer functions such as XLOOKUP, FILTER and TEXTJOIN exist only in newer Excel (2021 and Microsoft 365, and TEXTJOIN from 2019). If you use an older version, say so and ask for a formula that works there, for example INDEX with MATCH. Also, on some computers Excel expects a semicolon between arguments instead of a comma: <code>=SUMIFS(C:C;B:B;"Pens")</code>. If a pasted formula gives an error, try swapping commas for semicolons.</p>
+<h2>3. Test it on three rows you can check by hand</h2>
+<p>Before you apply the formula to 5,000 rows, pick three rows, work out the answer yourself with a calculator and compare. Include one odd row: an empty cell, a number stored as text, or a date typed in a different format. Most wrong formulas fail on exactly these.</p>
+<h2>4. Look for the usual traps</h2>
+<ul><li><b>Numbers stored as text:</b> the cell looks like a number but does not add up. Fix it with Data &gt; Text to Columns, or multiply by 1.</li><li><b>Extra spaces:</b> "Pens " does not match "Pens". Clean with <code>=TRIM(B2)</code>.</li><li><b>Ranges that stop too early:</b> check that the formula reaches the last row.</li><li><b>Hidden rows and filters:</b> SUM counts hidden rows. <code>SUBTOTAL(109;range)</code> skips rows hidden by a filter.</li></ul>
+<h2>Ask the AI to explain the formula</h2>
+<p>After you get it, write: "Explain this formula part by part." If you cannot follow the explanation, do not use the formula on client work. You are responsible for the numbers, not the tool.</p>
+<h2>A quick example</h2>
+<p>Names with messy spacing and capitals sit in column A and you want them tidy in column B. Ask: "Column A has full names with extra spaces and mixed capitalization. Give me a formula for column B that trims the spaces and capitalizes each word." You should get something like <code>=PROPER(TRIM(A2))</code>. Test it on three names, then fill it down.</p>
+<h2>Keep client data out of the prompt</h2>
+<p>You rarely need to paste real data. Describe the structure, or paste three rows with the names and numbers changed. More on this in <a href="what-not-to-paste-into-ai-tools.html">What Not to Paste Into AI Tools at Work</a>.</p>
+<h2>When to ask for help</h2>
+<p>If the sheet is large, feeds a report, or has formulas nobody understands anymore, it is worth having it cleaned and checked properly. That is part of the Excel and data-entry work I do. For more formulas, see <a href="excel-formulas-that-save-hours.html">5 Excel Formulas That Save Hours Every Week</a>.</p></div>
+<div class="cta"><b data-en="Need help with Excel, Word or office files?" data-ar="محتاج مساعدة في إكسل أو وورد أو ملفات الشغل؟">Need help with Excel, Word or office files?</b> <a class="btn" href="../index.html#contact" data-en="Get in touch" data-ar="تواصل معي">Get in touch</a></div>
+</article>
+</main>
+<footer><div class="container" style="text-align:center">
+<p>&copy; <span id="year"></span> <span data-en="Eng. Gergs Magdy. All rights reserved." data-ar="مهندس جرجس مجدي. جميع الحقوق محفوظة.">Eng. Gergs Magdy. All rights reserved.</span></p>
+</div></footer>
+<script>
+(function(){
+var d=document.documentElement;
+var th=localStorage.getItem('gm-theme'); if(th) d.setAttribute('data-theme',th); else if(window.matchMedia('(prefers-color-scheme: dark)').matches) d.setAttribute('data-theme','dark');
+document.getElementById('themeToggle').onclick=function(){var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('gm-theme',n);};
+var LANG=localStorage.getItem('gm-lang')||(((navigator.language||'en').slice(0,2))==='ar'?'ar':'en');
+function apply(l){LANG=l;localStorage.setItem('gm-lang',l);d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+document.getElementById('langToggle').textContent=l==='ar'?'EN':'\u0639';
+document.querySelectorAll('[data-en]').forEach(function(e){var v=e.getAttribute('data-'+l);if(v!==null)e.innerHTML=v;});
+document.title=window.T[l]+' | '+(l==='ar'?'\u062c\u0631\u062c\u0633 \u0645\u062c\u062f\u064a':'Eng. Gergs Magdy');}
+document.getElementById('langToggle').onclick=function(){apply(LANG==='ar'?'en':'ar');};
+document.getElementById('year').textContent=new Date().getFullYear();
+apply(LANG);
+window.addEventListener('scroll',function(){var h=d,p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;document.getElementById('progress').style.width=p+'%';},{passive:true});
+})();
+</script>
+<script data-goatcounter="https://gergsmagdy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
