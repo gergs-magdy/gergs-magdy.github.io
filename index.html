@@ -414,107 +414,6 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 .eyebrow{direction:ltr;unicode-bidi:isolate}
 .b.b-big p{color:#b6c6d6}
 @media(max-width:560px){.skill-icons{grid-template-columns:1fr}.sk:last-child:nth-child(odd){grid-column:auto}.sk{font-size:.9rem}}
-
-</style>
-<style id="gm-redesign">
-:root{--neon:#22e6c8;--neon2:#22d3ee;--amber:#ffb020;--secondary:#0ea5e9;--accent:#22d3ee}
-[data-theme="dark"]{--neon-glow:0 0 22px rgba(34,230,200,.28)}
-section{padding:88px 0}
-.sec-head{margin-bottom:48px}
-.sec-head .eyebrow{display:inline-block;font:700 .75rem/1 var(--font);letter-spacing:.16em;color:var(--neon2);padding:6px 12px;border:1px solid rgba(34,211,238,.4);border-radius:999px;margin-bottom:14px;background:rgba(34,211,238,.07)}
-.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin:14px auto 0;background:linear-gradient(90deg,var(--primary),var(--neon2),var(--neon));box-shadow:0 0 14px rgba(34,230,200,.55)}
-.sec-head p{margin-top:12px}
-/* logo */
-.gm-mark{width:40px;height:40px;background:#0b1120;border-radius:12px;padding:3px;border:1px solid rgba(34,230,200,.55);box-shadow:0 0 16px rgba(34,230,200,.35);filter:none}
-.logo{gap:11px;cursor:pointer}
-.logo-t{display:flex;flex-direction:column;line-height:1.1}
-.logo-t small{font-size:.62rem;font-weight:600;letter-spacing:.12em;-webkit-text-fill-color:var(--text-light);color:var(--text-light);margin-top:3px}
-.logo.ping .gm-mark{animation:ping .9s ease-out}
-@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,230,200,.8)}100%{box-shadow:0 0 0 18px rgba(34,230,200,0)}}
-footer .gm-mark{width:48px;height:48px}
-header{border-bottom:1px solid transparent;border-image:linear-gradient(90deg,transparent,rgba(34,211,238,.55),rgba(37,99,235,.55),transparent) 1}
-/* strips */
-.strip{position:relative;overflow:hidden}
-.ticker{background:#0b1120;border-block:1px solid rgba(34,211,238,.35);padding:15px 0;box-shadow:0 0 30px rgba(34,211,238,.1)}
-.ticker .track{display:flex;gap:46px;width:max-content;direction:ltr;animation:tick 38s linear infinite;padding-inline:23px}
-.ticker span{color:#cfeffa;font-weight:600;font-size:.92rem;letter-spacing:.04em;white-space:nowrap;display:flex;align-items:center;gap:46px}
-.ticker span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon)}
-@keyframes tick{to{transform:translateX(-50%)}}
-.avail{background:linear-gradient(100deg,#1d4ed8,#0ea5e9 55%,#14b8a6);padding:26px 0;color:#fff}
-.avail-in{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;text-align:center}
-.avail p{font-weight:700;font-size:1.1rem}
-.avail .dot{width:12px;height:12px;border-radius:50%;background:#7dffb2;box-shadow:0 0 0 0 rgba(125,255,178,.8);animation:dotp 1.8s infinite}
-@keyframes dotp{70%{box-shadow:0 0 0 12px rgba(125,255,178,0)}100%{box-shadow:0 0 0 0 rgba(125,255,178,0)}}
-.btn-light{background:#fff;color:#0b3a8a;padding:11px 24px;border-radius:12px;font-weight:700;transition:transform .25s}
-.btn-light:hover{transform:translateY(-2px)}
-/* process: connected steps */
-.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative;counter-reset:s}
-.steps::before{content:"";position:absolute;top:34px;inset-inline:12%;height:2px;background:linear-gradient(90deg,var(--primary),var(--neon2),var(--neon));box-shadow:0 0 12px rgba(34,230,200,.6);opacity:.8}
-.step{position:relative;text-align:center;padding:0 6px}
-.step-ic{width:68px;height:68px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:2px solid var(--neon2);color:var(--primary);box-shadow:0 0 0 6px var(--bg),0 0 20px rgba(34,211,238,.4);position:relative;z-index:1}
-.step-ic svg{width:28px;height:28px}
-.step-n{position:absolute;top:-6px;inset-inline-start:calc(50% + 18px);z-index:2;background:var(--amber);color:#1a1200;font:800 .72rem/1 var(--font);padding:5px 7px;border-radius:8px}
-.step h3{font-size:1.05rem;margin-bottom:8px}
-.step p{color:var(--text-light);font-size:.9rem}
-.picker{margin-top:56px;display:grid;grid-template-columns:.9fr 1.4fr;gap:34px;align-items:center;padding:34px;border-radius:24px;background:#0b1120;color:#e6f3fb;border:1px solid rgba(34,211,238,.4);box-shadow:0 0 40px rgba(34,211,238,.14),var(--shadow)}
-.picker h3{font-size:1.3rem;margin-bottom:8px;color:#fff}
-.picker p{color:#9fb4c7;font-size:.92rem}
-.picks{display:flex;flex-wrap:wrap;gap:10px}
-.pick{font:600 .86rem var(--font);color:#cfeffa;background:rgba(255,255,255,.05);border:1px solid rgba(148,163,184,.35);border-radius:999px;padding:9px 16px;cursor:pointer;transition:.2s}
-.pick:hover{border-color:var(--neon2)}
-.pick[aria-pressed="true"]{background:linear-gradient(90deg,#2563eb,#0ea5e9);border-color:var(--neon2);color:#fff;box-shadow:0 0 16px rgba(34,211,238,.5)}
-.picker-row{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:22px}
-.when{display:flex;align-items:center;gap:10px;font-size:.88rem;color:#9fb4c7}
-.when select{font:600 .88rem var(--font);background:#111a2e;color:#fff;border:1px solid rgba(148,163,184,.4);border-radius:10px;padding:9px 12px}
-/* bento */
-.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.b{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:30px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
-a.b:hover,.b:hover{transform:translateY(-5px);border-color:var(--neon2);box-shadow:0 18px 40px rgba(34,211,238,.18)}
-.b-big{grid-column:span 2;background:linear-gradient(135deg,#0b1120,#12294f);color:#e6f3fb;border-color:rgba(34,211,238,.4)}
-.b-big p{color:#aebfd0}.b-big h3{color:#fff;font-size:1.5rem}
-.b-wide{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:26px;border-style:dashed;border-color:var(--neon2)}
-.b h3{font-size:1.2rem}.b p{color:var(--text-light);font-size:.93rem}
-.b-tag{align-self:flex-start;font:700 .7rem var(--font);letter-spacing:.12em;text-transform:uppercase;color:#052e2b;background:var(--neon);padding:5px 10px;border-radius:8px}
-.b-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.b-chips span{font-size:.78rem;padding:5px 11px;border-radius:999px;border:1px solid rgba(34,211,238,.45);color:#bfeaf7}
-.b-link{margin-top:auto;font-weight:700;color:var(--primary);font-size:.9rem}
-.b-link::after{content:" \2192"}[dir="rtl"] .b-link::after{content:" \2190"}
-/* skills grid balance */
-.skill-icons{grid-template-columns:repeat(3,1fr);max-width:none;gap:20px}
-.sk{display:flex;align-items:center;gap:14px;text-align:start;padding:16px 18px;animation:none}
-.sk-ic{margin:0;flex-shrink:0}
-/* hover glow neon in dark */
-[data-theme="dark"] .card:hover,[data-theme="dark"] .sk:hover{box-shadow:var(--neon-glow);border-color:var(--neon2)}
-/* sticky whatsapp */
-.wa-fab{position:fixed;bottom:22px;inset-inline-start:20px;z-index:150;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-weight:700;font-size:.9rem;padding:13px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(37,211,102,.45),0 0 0 3px rgba(255,255,255,.25);transition:transform .25s}
-.wa-fab:hover{transform:translateY(-3px)}
-@media(max-width:860px){
- section{padding:64px 0}
- .steps{grid-template-columns:1fr 1fr;row-gap:34px}.steps::before{display:none}
- .picker{grid-template-columns:1fr;padding:26px 22px}
- .bento{grid-template-columns:1fr}.b-big{grid-column:auto}.b-wide{flex-direction:column;align-items:flex-start}
- .skill-icons{grid-template-columns:1fr 1fr}
- .logo-t small{display:none}
-}
-@media(max-width:560px){
- .steps{grid-template-columns:1fr}
- .wa-fab span{display:none}.wa-fab{padding:14px;bottom:20px}
- .skill-icons{grid-template-columns:1fr 1fr;gap:12px}.sk{padding:14px 12px;font-size:.82rem}
- .sk:last-child:nth-child(odd){grid-column:1/-1}
- .avail p{font-size:1rem}
-}
-@media (prefers-reduced-motion:reduce){.ticker .track,.avail .dot{animation:none!important}}
-
-/* one accent per section, consistent mapping */
-#about{--sec:#22d3ee}#services{--sec:#3b82f6}#process{--sec:#22e6c8}#skills{--sec:#ffb020}#work{--sec:#0ea5e9}#experience{--sec:#22e6c8}#blog{--sec:#3b82f6}#contact{--sec:#22d3ee}
-section .sec-head .eyebrow{color:var(--sec);border-color:var(--sec);background:transparent;box-shadow:0 0 14px color-mix(in srgb,var(--sec) 35%,transparent)}
-section .sec-head h2::after{background:var(--sec);box-shadow:0 0 14px var(--sec)}
-section .card .ic,section .skill-group h3 svg{color:var(--sec)}
-section .chip:hover,section .t-tag{border-color:var(--sec)}
-#skills .sk:hover,#blog .card:hover,#services .card:hover{border-color:var(--sec)}
-.eyebrow{direction:ltr;unicode-bidi:isolate}
-.b.b-big p{color:#b6c6d6}
-@media(max-width:560px){.skill-icons{grid-template-columns:1fr}.sk:last-child:nth-child(odd){grid-column:auto}.sk{font-size:.9rem}}
 .b-wide{grid-column:span 2}
 .b-sheet{background:#0f1a2e;color:#dbeafe;border-color:rgba(34,230,200,.45)}
 .b-sheet h3{color:#fff}.b.b-sheet p{color:#9fb4c7;font-size:.85rem}
@@ -545,7 +444,6 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
       <li><a href="#about" data-en="About" data-ar="عني">About</a></li>
       <li><a href="#services" data-en="Services" data-ar="خدماتي">Services</a></li>
       <li><a href="#skills" data-en="Skills" data-ar="مهاراتي">Skills</a></li>
-      <li><a href="#work" data-en="Work" data-ar="أعمالي">Work</a></li>
       <li><a href="#work" data-en="Work" data-ar="أعمالي">Work</a></li>
       <li><a href="#experience" data-en="Experience" data-ar="خبراتي">Experience</a></li>
       <li><a href="blog/" data-en="Blog" data-ar="المدونة">Blog</a></li>
@@ -616,10 +514,9 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 </section>
 
 <div class="strip ticker" aria-hidden="true"><div class="track"><span data-en="Excel" data-ar="إكسل">Excel</span><span data-en="Word" data-ar="وورد">Word</span><span data-en="PowerPoint" data-ar="بوربوينت">PowerPoint</span><span data-en="Access" data-ar="أكسيس">Access</span><span data-en="Data Entry" data-ar="إدخال بيانات">Data Entry</span><span data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span><span data-en="Websites &amp; Apps" data-ar="مواقع وتطبيقات">Websites &amp; Apps</span><span data-en="Networks" data-ar="شبكات">Networks</span><span data-en="IT Support" data-ar="دعم فني">IT Support</span><span data-en="Excel" data-ar="إكسل">Excel</span><span data-en="Word" data-ar="وورد">Word</span><span data-en="PowerPoint" data-ar="بوربوينت">PowerPoint</span><span data-en="Access" data-ar="أكسيس">Access</span><span data-en="Data Entry" data-ar="إدخال بيانات">Data Entry</span><span data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span><span data-en="Websites &amp; Apps" data-ar="مواقع وتطبيقات">Websites &amp; Apps</span><span data-en="Networks" data-ar="شبكات">Networks</span><span data-en="IT Support" data-ar="دعم فني">IT Support</span></div></div>
-<div class="strip ticker" aria-hidden="true"><div class="track"><span data-en="Excel" data-ar="إكسل">Excel</span><span data-en="Word" data-ar="وورد">Word</span><span data-en="PowerPoint" data-ar="بوربوينت">PowerPoint</span><span data-en="Access" data-ar="أكسيس">Access</span><span data-en="Data Entry" data-ar="إدخال بيانات">Data Entry</span><span data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span><span data-en="Websites &amp; Apps" data-ar="مواقع وتطبيقات">Websites &amp; Apps</span><span data-en="Networks" data-ar="شبكات">Networks</span><span data-en="IT Support" data-ar="دعم فني">IT Support</span><span data-en="Excel" data-ar="إكسل">Excel</span><span data-en="Word" data-ar="وورد">Word</span><span data-en="PowerPoint" data-ar="بوربوينت">PowerPoint</span><span data-en="Access" data-ar="أكسيس">Access</span><span data-en="Data Entry" data-ar="إدخال بيانات">Data Entry</span><span data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span><span data-en="Websites &amp; Apps" data-ar="مواقع وتطبيقات">Websites &amp; Apps</span><span data-en="Networks" data-ar="شبكات">Networks</span><span data-en="IT Support" data-ar="دعم فني">IT Support</span></div></div>
 <section id="about">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">01 · ABOUT</span><span class="eyebrow">01 · ABOUT</span>
+    <div class="sec-head reveal"><span class="eyebrow">01 · ABOUT</span>
       <h2 data-en="About Me" data-ar="نبذة عني">About Me</h2>
       <p data-en="The developer behind the profile" data-ar="المطور وراء هذا الملف">The developer behind the profile</p>
     </div>
@@ -643,7 +540,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 </section>
 <section class="alt" id="services">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">02 · SERVICES</span><span class="eyebrow">02 · SERVICES</span>
+    <div class="sec-head reveal"><span class="eyebrow">02 · SERVICES</span>
       <h2 data-en="What I Do" data-ar="ماذا أقدم">What I Do</h2>
       <p data-en="Simple, professional services built around quality and accuracy" data-ar="خدمات بسيطة واحترافية مبنية على الجودة والدقة">Simple, professional services built around quality and accuracy</p>
     </div>
@@ -705,7 +602,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 </section>
 <section class="alt" id="skills">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">04 · SKILLS</span><span class="eyebrow">04 · SKILLS</span>
+    <div class="sec-head reveal"><span class="eyebrow">04 · SKILLS</span>
       <h2 data-en="Professional Skills" data-ar="المهارات المهنية">Professional Skills</h2>
       <p data-en="What I bring to every project" data-ar="ما أقدمه في كل مشروع">What I bring to every project</p>
     </div>
@@ -799,7 +696,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 </section>
 <section class="alt" id="experience">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">06 · EXPERIENCE</span><span class="eyebrow">06 · EXPERIENCE</span>
+    <div class="sec-head reveal"><span class="eyebrow">06 · EXPERIENCE</span>
       <h2 data-en="Experience &amp; Journey" data-ar="الخبرة والمسيرة">Experience &amp; Journey</h2>
       <p data-en="My professional path so far" data-ar="مسيرتي المهنية حتى الآن">My professional path so far</p>
     </div>
@@ -819,7 +716,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 </section>
 <section id="blog">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">07 · BLOG</span><span class="eyebrow">07 · BLOG</span>
+    <div class="sec-head reveal"><span class="eyebrow">07 · BLOG</span>
       <h2 data-en="Latest Articles" data-ar="أحدث المقالات">Latest Articles</h2>
       <p data-en="Practical tips on Excel, Word and office work" data-ar="نصايح عملية عن إكسل ووورد وشغل المكتب">Practical tips on Excel, Word and office work</p>
     </div>
@@ -836,7 +733,7 @@ section .chip:hover,section .t-tag{border-color:var(--sec)}
 </div>
 <section class="alt" id="contact">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">08 · CONTACT</span><span class="eyebrow">08 · CONTACT</span>
+    <div class="sec-head reveal"><span class="eyebrow">08 · CONTACT</span>
       <h2 data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</h2>
       <p data-en="Let's connect and work together" data-ar="لنتواصل ونعمل معاً">Let's connect and work together</p>
     </div>
@@ -1287,36 +1184,6 @@ document.querySelectorAll('.card,.sk').forEach(function(el){
     el.style.setProperty('--my', (e.clientY - r.top) + 'px');
   });
 });
-</script>
-<a class="wa-fab" href="https://wa.me/201202463795" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.100 1.100 1 2.100 1.300 2.400 1.500.3.1.5.1.6-.1l.9-1.100c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg><span data-en="Chat on WhatsApp" data-ar="كلمني واتساب">Chat on WhatsApp</span></a>
-<audio id="gmChime" src="assets/gm-chime.mp3" preload="none"></audio>
-<script>
-(function(){
-  var logo=document.getElementById('gmLogo'),au=document.getElementById('gmChime');
-  logo.addEventListener('click',function(){
-    try{au.currentTime=0;var p=au.play();if(p&&p.catch)p.catch(function(){});}catch(e){}
-    logo.classList.remove('ping');void logo.offsetWidth;logo.classList.add('ping');
-  });
-  var picks=document.querySelectorAll('#picker .pick'),go=document.getElementById('pickGo'),when=document.getElementById('pickWhen');
-  function build(){
-    var chosen=[].filter.call(picks,function(b){return b.getAttribute('aria-pressed')==='true'}).map(function(b){return b.textContent});
-    var w=when.options[when.selectedIndex].textContent;
-    var ar=(typeof LANG!=='undefined'&&LANG==='ar');
-    var t=ar?('أهلاً م. جرجس، محتاج: '+(chosen.length?chosen.join('، '):'مساعدة في شغل')+'. الميعاد: '+w+'.')
-            :('Hi Gergs, I need: '+(chosen.length?chosen.join(', '):'help with a task')+'. Timing: '+w+'.');
-    go.href='https://wa.me/201202463795?text='+encodeURIComponent(t);
-  }
-  picks.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');build();})});
-  when.addEventListener('change',build);
-  document.getElementById('langToggle').addEventListener('click',function(){setTimeout(build,0)});
-  go.addEventListener('mouseenter',build);go.addEventListener('focus',build);go.addEventListener('touchstart',build,{passive:true});go.addEventListener('click',build);
-  var sr=document.getElementById('sampleReq');
-  sr.addEventListener('click',function(){
-    var ar=(typeof LANG!=='undefined'&&LANG==='ar');
-    sr.href='https://wa.me/201202463795?text='+encodeURIComponent(ar?'أهلاً م. جرجس، ممكن تبعتلي عينات من شغلك في إكسل ووورد؟':'Hi Gergs, could you send me samples of your Excel and Word work?');
-  });
-  build();
-})();
 </script>
 <a class="wa-fab" href="https://wa.me/201202463795" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.100 1.100 1 2.100 1.300 2.400 1.500.3.1.5.1.6-.1l.9-1.100c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg><span data-en="Chat on WhatsApp" data-ar="كلمني واتساب">Chat on WhatsApp</span></a>
 <audio id="gmChime" src="assets/gm-chime.mp3" preload="none"></audio>
