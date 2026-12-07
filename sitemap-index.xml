@@ -49,4 +49,20 @@
 <url><loc>https://gergs-magdy.github.io/work/portfolio-website.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://gergs-magdy.github.io/work/blog.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://gergs-magdy.github.io/work/live-excel-sheet.html</loc><lastmod>2026-12-03</lastmod></url>
+
+  <url>
+    <loc>https://gergs-magdy.github.io/blog/ai-prompt-template-office-work.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gergs-magdy.github.io/blog/protect-your-accounts-2fa-passkeys.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gergs-magdy.github.io/blog/keyboard-shortcuts-save-time.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
