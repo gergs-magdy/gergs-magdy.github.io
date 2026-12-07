@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Eng. Gergs Magdy - Portfolio">
 <meta property="og:title" content="جرجس مجدي | Eng. Gergs Magdy | IT Specialist, Excel &amp; Word Expert">
 <meta property="og:description" content="مهندس جرجس مجدي (Eng. Gergs Magdy) - IT Specialist, Excel &amp; Word expert, data entry and office work, graphic design. إكسل ووورد وأوراق الشغل، تقارير، إدخال بيانات، دعم فني.">
-<meta property="og:image" content="https://gergs-magdy.github.io/og-card.png?v=2">
+<meta property="og:image" content="https://gergs-magdy.github.io/og-card.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Eng. Gergs Magdy - IT Specialist, Excel and Word expert, portfolio">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="جرجس مجدي | Eng. Gergs Magdy | IT Specialist, Excel &amp; Word">
 <meta name="twitter:description" content="مهندس جرجس مجدي (Eng. Gergs Magdy) - IT Specialist, Excel &amp; Word expert, data entry, office work and design.">
-<meta name="twitter:image" content="https://gergs-magdy.github.io/og-card.png?v=2">
+<meta name="twitter:image" content="https://gergs-magdy.github.io/og-card.png?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,7 +58,7 @@
       "alternateName": ["جرجس مجدي", "مهندس جرجس مجدي", "المهندس جرجس مجدي", "م. جرجس مجدي", "Gergs Magdy", "Gerges Magdy", "Girgs Magdy", "Gergs Magdi"],
       "url": "https://gergs-magdy.github.io/",
       "mainEntityOfPage": "https://gergs-magdy.github.io/",
-      "image": "https://gergs-magdy.github.io/og-card.png?v=2",
+      "image": "https://gergs-magdy.github.io/og-card.png?v=3",
       "jobTitle": ["IT Specialist", "Data Entry Specialist", "Graphic Designer"],
       "description": "IT Specialist, Excel and Word expert, data entry and office work specialist in Egypt. Also works in graphic design, websites and apps, and computer networks.",
       "knowsAbout": ["Microsoft Excel", "Microsoft Word", "Microsoft PowerPoint", "Microsoft Access", "Data Entry", "Office Work", "Reports", "IT Support", "Graphic Design", "Website Development", "Computer Networks"],
@@ -155,10 +155,12 @@ footer .gm-mark{width:44px;height:44px;margin:0 auto 12px}
 .btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(37,99,235,.45)}
 .btn-outline{border-color:var(--border);color:var(--text)}
 .btn-outline:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-3px)}
-.hero-photo{position:relative;justify-self:center;transform-style:preserve-3d;will-change:transform;transition:transform .2s ease-out}
-.hero-photo .ring{position:absolute;inset:-11px;border-radius:50%;background:conic-gradient(from 0deg,var(--primary),var(--accent),var(--primary));animation:spin 8s linear infinite;z-index:0}
+.hero-photo{position:relative;justify-self:center;transform-style:preserve-3d;will-change:transform;transition:transform .2s ease-out;padding:8px;border-radius:34px}
+.hero-photo .ring{position:absolute;inset:0;border-radius:34px;overflow:hidden;z-index:0;background:rgba(37,99,235,.22)}
+.hero-photo .ring::before{content:"";position:absolute;left:50%;top:50%;width:190%;aspect-ratio:1;margin:-95% 0 0 -95%;background:conic-gradient(from 0deg,var(--primary),var(--accent),var(--secondary),var(--primary));animation:spin 9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero-photo img{position:relative;z-index:1;width:min(280px,64vw);height:auto;aspect-ratio:1;object-fit:cover;object-position:center 16%;border-radius:50%;border:6px solid var(--bg);box-shadow:var(--shadow)}
+.hero-photo picture{position:relative;z-index:1;display:block;padding:6px;border-radius:26px;background:var(--bg);box-shadow:0 22px 55px rgba(14,165,233,.20)}
+.hero-photo img{display:block;width:min(300px,70vw);height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:20px;box-shadow:var(--shadow)}
 .hero-socials{display:flex;gap:12px;margin-top:30px}
 .hero-socials a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--border);color:var(--text-light);transition:.25s}
 .hero-socials a:hover{transform:translateY(-4px);color:#fff;border-color:transparent}
@@ -544,7 +546,7 @@ a.b .b-link{margin-top:auto}
     </div>
     <div class="hero-photo reveal visible">
       <div class="ring"></div>
-      <picture><source srcset="/assets/profile-hero.webp" type="image/webp"><img src="/assets/profile-hero.jpg" alt="Eng. Gergs Magdy - مهندس جرجس مجدي" width="600" height="600" fetchpriority="high"></picture>
+      <picture><source srcset="/assets/profile-hero.webp?v=2" type="image/webp"><img src="/assets/profile-hero.jpg?v=2" alt="Eng. Gergs Magdy - مهندس جرجس مجدي" width="600" height="800" fetchpriority="high"></picture>
     </div>
   </div>
 </section>
