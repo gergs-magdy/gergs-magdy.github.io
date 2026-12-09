@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Professional Excel Report in Ten Minutes | Eng. Gergs Magdy</title>
+<meta name="description" content="A step-by-step way to build a clean, printable Excel report in ten minutes: a table, number formats, a pivot table, conditional formatting and print setup.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://gergs-magdy.github.io/blog/excel-report-in-10-minutes.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A Professional Excel Report in Ten Minutes">
+<meta property="og:description" content="A step-by-step way to build a clean, printable Excel report in ten minutes: a table, number formats, a pivot table, conditional formatting and print setup.">
+<meta property="og:url" content="https://gergs-magdy.github.io/blog/excel-report-in-10-minutes.html">
+<meta property="og:image" content="https://gergs-magdy.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="blog.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A Professional Excel Report in Ten Minutes", "alternativeHeadline": "تقرير Excel محترف في ١٠ دقايق", "datePublished": "2026-12-09", "inLanguage": ["ar", "en"], "author": {"@id": "https://gergs-magdy.github.io/#person"}, "mainEntityOfPage": "https://gergs-magdy.github.io/blog/excel-report-in-10-minutes.html", "image": "https://gergs-magdy.github.io/og-image.png"}</script>
+<script>window.T={en:"A Professional Excel Report in Ten Minutes",ar:"تقرير Excel محترف في ١٠ دقايق"};</script>
+</head>
+<body>
+<div id="progress"></div>
+<header><div class="container nav">
+<a href="../index.html" class="logo"><svg class="gm-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#0ea5e9"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><linearGradient id="gmbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs><g transform="translate(-6,4) scale(1.32)" fill="none" stroke="url(#gmg)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M27 14 L23.5 10.5 H14.5 L11 14 V30 L14.5 33.5 H23.5 L27 30 V25.5 H20"/><path d="M33 33.5 V13 L41 22 L49 13 V33.5"/><path d="M27 14 L33 8 H38"/></g><g transform="translate(-6,4) scale(1.32)" fill="url(#gmg)"><circle cx="38" cy="8" r="2.4"/><circle cx="20" cy="25.5" r="2.4"/><circle cx="33" cy="33.5" r="2.4"/><circle cx="49" cy="33.5" r="2.4"/></g></svg><span>Gergs Magdy</span></a>
+<ul class="nav-links">
+<li><a href="../index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+<li><a href="../index.html#services" data-en="Services" data-ar="خدماتي">Services</a></li>
+<li><a href="index.html" class="active" data-en="Blog" data-ar="المدونة">Blog</a></li>
+<li><a href="../index.html#contact" data-en="Contact" data-ar="تواصل معي">Contact</a></li>
+</ul>
+<div class="nav-actions">
+<button class="icon-btn" id="langToggle" aria-label="Switch language">ع</button>
+<button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><span class="moon-icon">&#9790;</span><span class="sun-icon">&#9728;</span></button>
+</div></div></header>
+<main class="container wrap">
+<a class="back" href="index.html" data-en="&larr; All articles" data-ar="&rarr; كل المقالات">&larr; All articles</a>
+<article>
+<h1 data-en="A Professional Excel Report in Ten Minutes" data-ar="تقرير Excel محترف في ١٠ دقايق">A Professional Excel Report in Ten Minutes</h1>
+<p class="meta"><span data-en="By Eng. Gergs Magdy" data-ar="بقلم م. جرجس مجدي">By Eng. Gergs Magdy</span> &middot; <time datetime="2026-12-09" dir="ltr">2026-12-09</time> &middot; <span data-en="3 min read" data-ar="3 دقايق قراءة">3 min read</span></p>
+<div class="body" id="art" data-en="&lt;p&gt;The report that gets signed off is not the cleverest one, it is the clearest one. The difference between a file that gets read and a file that comes back for corrections is structure, and structure takes minutes if you do it in order.&lt;/p&gt;
+&lt;p&gt;This is about a recurring report whose data is already there: sales, stock, attendance, expenses. If the data itself needs cleaning, the time goes there, not into formatting.&lt;/p&gt;
+&lt;h2&gt;Before you open Excel: three questions&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;b&gt;Who reads it?&lt;/b&gt; A manager who wants one number, or an accountant who wants every line? The layout changes.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;What decision does it support?&lt;/b&gt; If there is no decision, the report does not need to look like this.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;What is the period?&lt;/b&gt; From this date to that date, written inside the report, not kept in your head.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;Minutes 1 and 2: turn the data into a table&lt;/h2&gt;
+&lt;p&gt;Select the data and press &lt;b&gt;Ctrl+T&lt;/b&gt;. A table gives you filters, formulas that extend when you add a row, and named references instead of A1:B4000. One header row at the top, no blank rows, no merged cells.&lt;/p&gt;
+&lt;h2&gt;Minute 3: one number format&lt;/h2&gt;
+&lt;p&gt;Select the whole column and set its format once: numbers with a thousands separator and two decimals, dates in one format, percentages as percentages. Mixing two formats is the most common reason someone asks why the total looks wrong.&lt;/p&gt;
+&lt;h2&gt;Minutes 4 and 5: one total and a pivot table&lt;/h2&gt;
+&lt;p&gt;Use &lt;b&gt;SUBTOTAL&lt;/b&gt; for the total line instead of SUM. SUBTOTAL ignores rows hidden by a filter, so the total stays correct while the reader filters.&lt;/p&gt;
+&lt;p&gt;If you need a split by item or by month, use a &lt;b&gt;PivotTable&lt;/b&gt; instead of ten formulas: one field in Rows, one in Values, one in Filters. It takes a minute and updates when the data changes.&lt;/p&gt;
+&lt;h2&gt;Minute 6: conditional formatting for two things only&lt;/h2&gt;
+&lt;p&gt;One rule for the number below target, one for anything late. If the whole report is coloured, nothing stands out. One colour on one thing works better than ten colours.&lt;/p&gt;
+&lt;h2&gt;Minutes 7 and 8: print setup&lt;/h2&gt;
+&lt;p&gt;Before you send a PDF: landscape for a wide report, &lt;b&gt;Fit to width&lt;/b&gt; so columns are not cut off, and &lt;b&gt;Print Titles&lt;/b&gt; so the header row repeats on every page, with sensible margins. Open the print preview and look at it.&lt;/p&gt;
+&lt;h2&gt;Minutes 9 and 10: a small cover and a checklist&lt;/h2&gt;
+&lt;p&gt;A first sheet with four lines: report name, period, who made it, last update date. Then this checklist before you send:&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;The total matches the source, or a second way of calculating it.&lt;/li&gt;
+&lt;li&gt;No cells showing #REF! or #DIV/0!.&lt;/li&gt;
+&lt;li&gt;No filter left switched on without you noticing.&lt;/li&gt;
+&lt;li&gt;No numbers stored as text (the green triangle next to the cell).&lt;/li&gt;
+&lt;li&gt;The file was tested as a PDF and every page is readable.&lt;/li&gt;
+&lt;li&gt;The file name says what it is: stock-report-dec-2026, not Book1.&lt;/li&gt;&lt;/ol&gt;
+&lt;h2&gt;If the report repeats every month&lt;/h2&gt;
+&lt;p&gt;Save the file as a Template and keep the data on a sheet separate from the formatting. Next month you paste the new data, refresh the pivot table, and the report is done. That is what turns ten minutes into three.&lt;/p&gt;" data-ar="&lt;p&gt;التقرير اللي بيتقفل عليه الشغل مش بيبقى أذكى تقرير، بيبقى أوضح تقرير. الفرق بين ملف بيتفتح وملف بيترجع للتصحيح هو التنظيم مش التحليل، والتنظيم بياخد دقايق لو عملته بترتيب.&lt;/p&gt;
+&lt;p&gt;الكلام هنا عن تقرير دوري بياناته موجودة وجاهزة: مبيعات، مخزون، حضور، مصروفات. لو البيانات نفسها محتاجة تنضيف، الوقت بيروح هناك مش في التنسيق.&lt;/p&gt;
+&lt;h2&gt;قبل ما تفتح إكسل: ٣ أسئلة&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;b&gt;مين هيقرأ التقرير؟&lt;/b&gt; مدير عايز رقم واحد، ولا محاسب عايز تفاصيل كل بند؟ الشكل بيختلف.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;إيه القرار اللي هياخده القارئ؟&lt;/b&gt; لو مفيش قرار، التقرير مش محتاج يتعمل بالشكل ده.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;إيه الفترة؟&lt;/b&gt; من تاريخ كذا لتاريخ كذا، مكتوبة في التقرير نفسه مش في دماغك.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;الدقيقة ١ و٢: حوّل البيانات لجدول&lt;/h2&gt;
+&lt;p&gt;حدد البيانات واعمل &lt;b&gt;Ctrl+T&lt;/b&gt;. الجدول بيديك فلاتر جاهزة، ومعادلات بتتمدد لوحدها لما تضيف صف، ومراجع بأسماء بدل A1:B4000. أول حاجة تظبطها: صف عنوان واحد في الأول، من غير سطور فاضية، ومن غير خلايا مدمجة.&lt;/p&gt;
+&lt;h2&gt;الدقيقة ٣: تنسيق أرقام موحد&lt;/h2&gt;
+&lt;p&gt;اختار العمود كله واضبط تنسيقه مرة واحدة: أرقام بفاصل آلاف وخانتين عشريتين، تواريخ بصيغة واحدة، ونسب بالنسبة المئوية. الخلط بين صيغتين هو أشهر سبب لسؤال «ليه الإجمالي مش مظبوط؟».&lt;/p&gt;
+&lt;h2&gt;الدقيقة ٤ و٥: إجمالي واحد وجدول محوري&lt;/h2&gt;
+&lt;p&gt;سطر الإجمالي بمعادلة &lt;b&gt;SUBTOTAL&lt;/b&gt; بدل SUM، لأن SUBTOTAL بيتجاهل الصفوف المخفية بالفلاتر، فالإجمالي بيفضل صح وقت ما القارئ بيفلتر.&lt;/p&gt;
+&lt;p&gt;ولو محتاج تقسيم حسب بند أو شهر، اعمل &lt;b&gt;PivotTable&lt;/b&gt; بدل عشر معادلات: حقل في الصفوف، حقل في القيم، وحقل في الفلتر. بتتظبط في دقيقة، وبتتحدث لما البيانات تتغير.&lt;/p&gt;
+&lt;h2&gt;الدقيقة ٦: تنسيق شرطي لحاجتين بس&lt;/h2&gt;
+&lt;p&gt;قاعدة واحدة للرقم اللي تحت المستهدف، وقاعدة للتأخير. لو التقرير كله ألوان، مفيش حاجة بتلفت النظر. لون واحد على حاجة واحدة بيشتغل أكتر من عشرة ألوان.&lt;/p&gt;
+&lt;h2&gt;الدقيقة ٧ و٨: الطباعة&lt;/h2&gt;
+&lt;p&gt;قبل ما تبعت PDF: اتجاه الصفحة أفقي للتقرير العريض، &lt;b&gt;Fit to width&lt;/b&gt; بدل ما الأعمدة تتقطع، و&lt;b&gt;Print Titles&lt;/b&gt; لتكرار صف العنوان في كل صفحة، وهوامش معقولة. جرّب معاينة الطباعة فعلًا، مش تتوقع.&lt;/p&gt;
+&lt;h2&gt;الدقيقة ٩ و١٠: غلاف صغير وقايمة مراجعة&lt;/h2&gt;
+&lt;p&gt;شيت أول فيه أربع سطور: اسم التقرير، الفترة، مين عمله، وتاريخ آخر تحديث. وبعدها قايمة المراجعة قبل الإرسال:&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;الإجمالي مطابق للمصدر أو لطريقة حساب تانية.&lt;/li&gt;
+&lt;li&gt;مفيش خلايا فيها أخطاء زي #REF! أو #DIV/0!.&lt;/li&gt;
+&lt;li&gt;مفيش فلتر متساب شغال من غير ما تلاحظ.&lt;/li&gt;
+&lt;li&gt;الأرقام مش متخزنة كنص (المثلث الأخضر اللي في جنب الخلية).&lt;/li&gt;
+&lt;li&gt;الملف اتجرب كـPDF وكل الصفحات مقروءة.&lt;/li&gt;
+&lt;li&gt;اسم الملف مفهوم: تقرير-المخزون-ديسمبر-2026 بدل Book1.&lt;/li&gt;&lt;/ol&gt;
+&lt;h2&gt;لو التقرير بيتكرر كل شهر&lt;/h2&gt;
+&lt;p&gt;احفظ الملف كـTemplate، وخلي البيانات في شيت منفصل عن شيت التنسيق. الشهر الجاي بتلصق البيانات الجديدة، وتعمل Refresh للجدول المحوري، والتقرير جاهز. ده اللي بيحوّل عشر دقايق لتلاتة.&lt;/p&gt;"><p>The report that gets signed off is not the cleverest one, it is the clearest one. The difference between a file that gets read and a file that comes back for corrections is structure, and structure takes minutes if you do it in order.</p>
+<p>This is about a recurring report whose data is already there: sales, stock, attendance, expenses. If the data itself needs cleaning, the time goes there, not into formatting.</p>
+<h2>Before you open Excel: three questions</h2>
+<ul><li><b>Who reads it?</b> A manager who wants one number, or an accountant who wants every line? The layout changes.</li>
+<li><b>What decision does it support?</b> If there is no decision, the report does not need to look like this.</li>
+<li><b>What is the period?</b> From this date to that date, written inside the report, not kept in your head.</li></ul>
+<h2>Minutes 1 and 2: turn the data into a table</h2>
+<p>Select the data and press <b>Ctrl+T</b>. A table gives you filters, formulas that extend when you add a row, and named references instead of A1:B4000. One header row at the top, no blank rows, no merged cells.</p>
+<h2>Minute 3: one number format</h2>
+<p>Select the whole column and set its format once: numbers with a thousands separator and two decimals, dates in one format, percentages as percentages. Mixing two formats is the most common reason someone asks why the total looks wrong.</p>
+<h2>Minutes 4 and 5: one total and a pivot table</h2>
+<p>Use <b>SUBTOTAL</b> for the total line instead of SUM. SUBTOTAL ignores rows hidden by a filter, so the total stays correct while the reader filters.</p>
+<p>If you need a split by item or by month, use a <b>PivotTable</b> instead of ten formulas: one field in Rows, one in Values, one in Filters. It takes a minute and updates when the data changes.</p>
+<h2>Minute 6: conditional formatting for two things only</h2>
+<p>One rule for the number below target, one for anything late. If the whole report is coloured, nothing stands out. One colour on one thing works better than ten colours.</p>
+<h2>Minutes 7 and 8: print setup</h2>
+<p>Before you send a PDF: landscape for a wide report, <b>Fit to width</b> so columns are not cut off, and <b>Print Titles</b> so the header row repeats on every page, with sensible margins. Open the print preview and look at it.</p>
+<h2>Minutes 9 and 10: a small cover and a checklist</h2>
+<p>A first sheet with four lines: report name, period, who made it, last update date. Then this checklist before you send:</p>
+<ol><li>The total matches the source, or a second way of calculating it.</li>
+<li>No cells showing #REF! or #DIV/0!.</li>
+<li>No filter left switched on without you noticing.</li>
+<li>No numbers stored as text (the green triangle next to the cell).</li>
+<li>The file was tested as a PDF and every page is readable.</li>
+<li>The file name says what it is: stock-report-dec-2026, not Book1.</li></ol>
+<h2>If the report repeats every month</h2>
+<p>Save the file as a Template and keep the data on a sheet separate from the formatting. Next month you paste the new data, refresh the pivot table, and the report is done. That is what turns ten minutes into three.</p></div>
+<div class="cta"><b data-en="Need help with Excel, Word or office files?" data-ar="محتاج مساعدة في إكسل أو وورد أو ملفات الشغل؟">Need help with Excel, Word or office files?</b> <a class="btn" href="../index.html#contact" data-en="Get in touch" data-ar="تواصل معي">Get in touch</a></div>
+</article>
+</main>
+<footer><div class="container" style="text-align:center">
+<p>&copy; <span id="year"></span> <span data-en="Eng. Gergs Magdy. All rights reserved." data-ar="مهندس جرجس مجدي. جميع الحقوق محفوظة.">Eng. Gergs Magdy. All rights reserved.</span></p>
+</div></footer>
+<script>
+(function(){
+var d=document.documentElement;
+var th=localStorage.getItem('gm-theme'); if(th) d.setAttribute('data-theme',th); else if(window.matchMedia('(prefers-color-scheme: dark)').matches) d.setAttribute('data-theme','dark');
+document.getElementById('themeToggle').onclick=function(){var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('gm-theme',n);};
+var LANG=localStorage.getItem('gm-lang')||(((navigator.language||'en').slice(0,2))==='ar'?'ar':'en');
+function apply(l){LANG=l;localStorage.setItem('gm-lang',l);d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+document.getElementById('langToggle').textContent=l==='ar'?'EN':'\u0639';
+document.querySelectorAll('[data-en]').forEach(function(e){var v=e.getAttribute('data-'+l);if(v!==null)e.innerHTML=v;});
+document.title=window.T[l]+' | '+(l==='ar'?'\u062c\u0631\u062c\u0633 \u0645\u062c\u062f\u064a':'Eng. Gergs Magdy');}
+document.getElementById('langToggle').onclick=function(){apply(LANG==='ar'?'en':'ar');};
+document.getElementById('year').textContent=new Date().getFullYear();
+apply(LANG);
+window.addEventListener('scroll',function(){var h=d,p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;document.getElementById('progress').style.width=p+'%';},{passive:true});
+})();
+</script>
+<script data-goatcounter="https://gergsmagdy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
