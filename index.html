@@ -334,6 +334,33 @@ body::before{content:"";position:fixed;inset:-44px;z-index:-1;pointer-events:non
 .cf-status{margin:10px 0 0;font-size:14px;min-height:20px;color:var(--text-light)}
 .cf-status.ok{color:#059669;font-weight:600}
 .cf-status.err{color:#d97706}
+
+/* --- Quick picks, proof band, free tools, comparison table --- */
+.pick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pick-card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px 22px;box-shadow:var(--shadow);transition:transform .3s,border-color .3s}
+.pick-card:hover{transform:translateY(-4px);border-color:var(--primary)}
+.pc-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(37,99,235,.1);color:var(--primary);font-weight:800;font-size:1.1rem}
+.pick-card h3{font-size:1.02rem}
+.pick-card p{font-size:.9rem;color:var(--text-light);line-height:1.8}
+.pc-go{margin-top:auto;padding-top:8px;color:var(--primary);font-weight:800;font-size:.88rem}
+.proof-band{background:linear-gradient(120deg,var(--primary),var(--secondary));color:#fff;border-radius:24px;padding:30px 28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:space-between;box-shadow:var(--shadow)}
+.proof-band h2{font-size:1.2rem;color:#fff}
+.proof-band p{opacity:.94;font-size:.94rem;margin-top:6px;max-width:62ch}
+.proof-band .btn-light{background:#fff;color:#0b1120}
+.cmp{width:100%;border-collapse:collapse;margin-top:26px;background:var(--card);border:1px solid var(--border);border-radius:18px;overflow:hidden;font-size:.9rem}
+.cmp th,.cmp td{padding:12px 14px;text-align:start;border-bottom:1px solid var(--border)}
+.cmp thead th{background:rgba(37,99,235,.07);font-weight:800;font-size:.84rem}
+.cmp tbody tr:last-child td{border-bottom:0}
+.cmp td:first-child{font-weight:700;color:var(--text)}
+.cmp td{color:var(--text-light)}
+.tool-card{cursor:default}
+#tools .cards{grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:1100px){#tools .cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){#tools .cards{grid-template-columns:1fr}}
+section[id]{scroll-margin-top:84px}
+.tool-card .soon{display:inline-block;margin-top:auto;font-size:.78rem;font-weight:800;color:var(--text-light);background:rgba(91,100,114,.1);border-radius:999px;padding:3px 11px}
+@media(max-width:900px){.pick-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.pick-grid{grid-template-columns:1fr}.cmp{display:block;overflow-x:auto;white-space:nowrap}}
 </style>
 <style id="gm-redesign">
 :root{--neon:#22e6c8;--neon2:#22d3ee;--amber:#ffb020;--secondary:#0ea5e9;--accent:#22d3ee}
@@ -570,9 +597,25 @@ a.b .b-link{margin-top:auto}
 </section>
 
 <div class="strip ticker" aria-hidden="true"><div class="track"><span data-en="Excel" data-ar="إكسل">Excel</span><span data-en="Word" data-ar="وورد">Word</span><span data-en="PowerPoint" data-ar="بوربوينت">PowerPoint</span><span data-en="Access" data-ar="أكسيس">Access</span><span data-en="Data Entry" data-ar="إدخال بيانات">Data Entry</span><span data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span><span data-en="Websites &amp; Apps" data-ar="مواقع وتطبيقات">Websites &amp; Apps</span><span data-en="Networks" data-ar="شبكات">Networks</span><span data-en="IT Support" data-ar="دعم فني">IT Support</span><span data-en="Excel" data-ar="إكسل">Excel</span><span data-en="Word" data-ar="وورد">Word</span><span data-en="PowerPoint" data-ar="بوربوينت">PowerPoint</span><span data-en="Access" data-ar="أكسيس">Access</span><span data-en="Data Entry" data-ar="إدخال بيانات">Data Entry</span><span data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span><span data-en="Websites &amp; Apps" data-ar="مواقع وتطبيقات">Websites &amp; Apps</span><span data-en="Networks" data-ar="شبكات">Networks</span><span data-en="IT Support" data-ar="دعم فني">IT Support</span></div></div>
+<section id="find">
+  <div class="container">
+    <div class="sec-head reveal"><span class="eyebrow">01 · START HERE</span>
+      <h2 data-en="Find what fits you" data-ar="ابحث عن اللي يناسبك">Find what fits you</h2>
+      <p data-en="Pick the kind of work you need and go straight to it." data-ar="اختار نوع الشغل اللي محتاجه وروح على الطول للتفاصيل.">Pick the kind of work you need and go straight to it.</p>
+    </div>
+    <div class="pick-grid">
+      <a class="pick-card reveal" href="services/excel-reports.html"><span class="pc-ic">⌗</span><h3 data-en="Excel &amp; Word" data-ar="إكسل ووورد">Excel &amp; Word</h3><p data-en="Reports, formulas and long documents that stay tidy." data-ar="تقارير ومعادلات ومستندات طويلة بتفضل مرتبة.">Reports, formulas and long documents that stay tidy.</p><span class="pc-go" data-en="Open" data-ar="افتح">Open</span></a>
+      <a class="pick-card reveal" href="services/excel-reports.html"><span class="pc-ic">≡</span><h3 data-en="Data analysis" data-ar="تحليل بيانات">Data analysis</h3><p data-en="Clean data, summaries and charts you can present." data-ar="بيانات مرتبة وملخصات ورسوم تعرضها بثقة.">Clean data, summaries and charts you can present.</p><span class="pc-go" data-en="Open" data-ar="افتح">Open</span></a>
+      <a class="pick-card reveal" href="services/admin-support.html"><span class="pc-ic">⌘</span><h3 data-en="IT support" data-ar="دعم فني IT">IT support</h3><p data-en="Troubleshooting, device setup and admin tasks." data-ar="حل مشاكل، تجهيز أجهزة، ومهام إدارية.">Troubleshooting, device setup and admin tasks.</p><span class="pc-go" data-en="Open" data-ar="افتح">Open</span></a>
+      <a class="pick-card reveal" href="#services"><span class="pc-ic">✦</span><h3 data-en="Design" data-ar="تصميم">Design</h3><p data-en="Social designs, logos and print that look clean." data-ar="تصميمات سوشيال ولوجو ومطبوعات بشكل نطيف.">Social designs, logos and print that look clean.</p><span class="pc-go" data-en="Open" data-ar="افتح">Open</span></a>
+      <a class="pick-card reveal" href="blog/ai-tools-and-automation-for-office-work.html"><span class="pc-ic">◈</span><h3 data-en="AI at work" data-ar="ذكاء اصطناعي">AI at work</h3><p data-en="Use AI tools for office work without the risk." data-ar="استخدام أدوات الذكاء الاصطناعي في شغل المكتب بأمان.">Use AI tools for office work without the risk.</p><span class="pc-go" data-en="Read" data-ar="اقرا">Read</span></a>
+      <a class="pick-card reveal" href="#contact"><span class="pc-ic">◧</span><h3 data-en="Freelance skills" data-ar="مهارات عمل حر">Freelance skills</h3><p data-en="Practical skills for independent work." data-ar="مهارات عملية للشغل المستقل.">Practical skills for independent work.</p><span class="pc-go" data-en="Talk to me" data-ar="كلّمني">Talk to me</span></a>
+    </div>
+  </div>
+</section>
 <section id="about">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">01 · ABOUT</span>
+    <div class="sec-head reveal"><span class="eyebrow">02 · ABOUT</span>
       <h2 data-en="About Me" data-ar="نبذة عني">About Me</h2>
       <p data-en="The developer behind the profile" data-ar="المطور وراء هذا الملف">The developer behind the profile</p>
     </div>
@@ -601,7 +644,7 @@ a.b .b-link{margin-top:auto}
 </section>
 <section class="alt" id="services">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">02 · SERVICES</span>
+    <div class="sec-head reveal"><span class="eyebrow">03 · SERVICES</span>
       <h2 data-en="What I Do" data-ar="ماذا أقدم">What I Do</h2>
       <p data-en="Simple, professional services built around quality and accuracy" data-ar="خدمات بسيطة واحترافية مبنية على الجودة والدقة">Simple, professional services built around quality and accuracy</p>
     </div>
@@ -643,14 +686,29 @@ a.b .b-link{margin-top:auto}
 </section>
 <section id="packages">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">03 · PACKAGES</span><h2 data-en="Packages" data-ar="الباقات">Packages</h2><p data-en="What each type of work includes. Price is agreed per task, before I start." data-ar="إيه اللي بتشمله كل باقة. السعر بيتحدد لكل مهمة قبل ما أبدأ.">What each type of work includes. Price is agreed per task, before I start.</p></div>
+    <div class="sec-head reveal"><span class="eyebrow">04 · PACKAGES</span><h2 data-en="Packages" data-ar="الباقات">Packages</h2><p data-en="What each type of work includes. Price is agreed per task, before I start." data-ar="إيه اللي بتشمله كل باقة. السعر بيتحدد لكل مهمة قبل ما أبدأ.">What each type of work includes. Price is agreed per task, before I start.</p></div>
     <div class="pkgs"><article class="pkg reveal"><h3 data-en="Quick Task" data-ar="مهمة سريعة">Quick Task</h3><p class="pkg-d" data-en="One file, fixed or built from scratch." data-ar="ملف واحد، يتصلّح أو يتعمل من الصفر.">One file, fixed or built from scratch.</p><ul><li data-en="An Excel sheet, Word document or PowerPoint fixed, formatted or built" data-ar="شيت إكسل أو مستند وورد أو عرض بوربوينت يتصلّح أو يتنسّق أو يتعمل">An Excel sheet, Word document or PowerPoint fixed, formatted or built</li><li data-en="Data entry or clean-up for a single file" data-ar="إدخال أو تنظيف بيانات لملف واحد">Data entry or clean-up for a single file</li><li data-en="Delivered as an editable file, ready to use" data-ar="تسليم ملف قابل للتعديل وجاهز للاستخدام">Delivered as an editable file, ready to use</li></ul><a class="btn btn-outline pkg-q" href="https://wa.me/201202463795" target="_blank" rel="noopener" data-q-en="Quick Task" data-q-ar="مهمة سريعة" data-en="Request a quote" data-ar="اطلب عرض سعر">Request a quote</a></article><article class="pkg reveal"><h3 data-en="Office Setup" data-ar="تنظيم الشغل">Office Setup</h3><p class="pkg-d" data-en="A small system for work that repeats every week." data-ar="نظام صغير للشغل اللي بيتكرر كل أسبوع.">A small system for work that repeats every week.</p><ul><li data-en="Excel templates with formulas for reports, attendance or tracking" data-ar="قوالب إكسل بمعادلات للتقارير أو الحضور أو المتابعة">Excel templates with formulas for reports, attendance or tracking</li><li data-en="Word templates and long-report formatting" data-ar="قوالب وورد وتنسيق التقارير الطويلة">Word templates and long-report formatting</li><li data-en="File and folder organization, plus data clean-up" data-ar="تنظيم الملفات والمجلدات، وتنظيف البيانات">File and folder organization, plus data clean-up</li></ul><a class="btn btn-outline pkg-q" href="https://wa.me/201202463795" target="_blank" rel="noopener" data-q-en="Office Setup" data-q-ar="تنظيم الشغل" data-en="Request a quote" data-ar="اطلب عرض سعر">Request a quote</a></article><article class="pkg reveal"><h3 data-en="Web &amp; Design" data-ar="ويب وتصميم">Web &amp; Design</h3><p class="pkg-d" data-en="A simple web presence or visuals for your brand." data-ar="حضور بسيط على الويب أو تصميمات لبراندك.">A simple web presence or visuals for your brand.</p><ul><li data-en="A simple website or landing page, mobile-friendly, Arabic and/or English" data-ar="موقع بسيط أو صفحة هبوط تظبط على الموبايل، عربي و/أو إنجليزي">A simple website or landing page, mobile-friendly, Arabic and/or English</li><li data-en="Social media designs, logos and presentation design" data-ar="تصميمات سوشيال ميديا ولوجو وتصميم عروض">Social media designs, logos and presentation design</li><li data-en="Source files delivered with the final work" data-ar="تسليم الملفات المصدرية مع الشغل النهائي">Source files delivered with the final work</li></ul><a class="btn btn-outline pkg-q" href="https://wa.me/201202463795" target="_blank" rel="noopener" data-q-en="Web and Design" data-q-ar="ويب وتصميم" data-en="Request a quote" data-ar="اطلب عرض سعر">Request a quote</a></article></div>
+    <table class="cmp reveal">
+      <thead><tr>
+        <th data-en="Compare" data-ar="المقارنة">Compare</th>
+        <th data-en="Quick Task" data-ar="مهمة سريعة">Quick Task</th>
+        <th data-en="Office Setup" data-ar="تجهيز مكتب">Office Setup</th>
+        <th data-en="Web &amp; Design" data-ar="ويب وتصميم">Web &amp; Design</th>
+      </tr></thead>
+      <tbody>
+        <tr><td data-en="Scope" data-ar="حجم الشغل">Scope</td><td data-en="One file or task" data-ar="ملف أو مهمة واحدة">One file or task</td><td data-en="A small system for recurring work" data-ar="نظام شغل صغير لشغل متكرر">A small system for recurring work</td><td data-en="A website or brand visuals" data-ar="موقع أو تصميمات لعلامتك">A website or brand visuals</td></tr>
+        <tr><td data-en="Revisions" data-ar="المراجعات">Revisions</td><td data-en="One round" data-ar="مراجعة واحدة">One round</td><td data-en="Until it works for you" data-ar="لحد ما يشتغل معاك">Until it works for you</td><td data-en="Until it works for you" data-ar="لحد ما يشتغل معاك">Until it works for you</td></tr>
+        <tr><td data-en="Timing" data-ar="المدة">Timing</td><td data-en="Agreed before start" data-ar="تتفق قبل البدء">Agreed before start</td><td data-en="Agreed before start" data-ar="تتفق قبل البدء">Agreed before start</td><td data-en="Agreed before start" data-ar="تتفق قبل البدء">Agreed before start</td></tr>
+        <tr><td data-en="Price" data-ar="السعر">Price</td><td colspan="3" data-en="Agreed on WhatsApp based on the size of the work" data-ar="يتفق عليه في الواتساب حسب حجم الشغل">Agreed on WhatsApp based on the size of the work</td></tr>
+      </tbody>
+    </table>
+
     <p class="pkg-note reveal" data-en="Not sure which one fits? Describe the task and I will tell you." data-ar="مش متأكد أنهي واحدة تناسبك؟ اوصفلي المهمة وهقولك.">Not sure which one fits? Describe the task and I will tell you.</p>
   </div>
 </section>
 <section class="alt" id="process">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">04 · PROCESS</span><h2 data-en="How I Work" data-ar="طريقة الشغل">How I Work</h2><p data-en="Four simple steps from your message to the finished file" data-ar="أربع خطوات بسيطة من رسالتك لحد الملف الجاهز">Four simple steps from your message to the finished file</p></div>
+    <div class="sec-head reveal"><span class="eyebrow">05 · PROCESS</span><h2 data-en="How I Work" data-ar="طريقة الشغل">How I Work</h2><p data-en="Four simple steps from your message to the finished file" data-ar="أربع خطوات بسيطة من رسالتك لحد الملف الجاهز">Four simple steps from your message to the finished file</p></div>
     <ol class="steps"><li class="step reveal"><span class="step-n">01</span><div class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3 data-en="Send your task" data-ar="ابعت طلبك">Send your task</h3><p data-en="Message me on WhatsApp or use the form: what you need and when." data-ar="ابعتلي على واتساب أو من الفورم: محتاج إيه وامتى.">Message me on WhatsApp or use the form: what you need and when.</p></li><li class="step reveal"><span class="step-n">02</span><div class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3 data-en="Agree the plan" data-ar="نتفق على الخطة">Agree the plan</h3><p data-en="We confirm the scope, timeline and price before I start." data-ar="نحدد المطلوب والمدة والسعر قبل ما أبدأ.">We confirm the scope, timeline and price before I start.</p></li><li class="step reveal"><span class="step-n">03</span><div class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><h3 data-en="I get it done" data-ar="أنفذ الشغل">I get it done</h3><p data-en="The work is done carefully and checked for accuracy." data-ar="الشغل بيتنفذ بدقة وبيتراجع قبل التسليم.">The work is done carefully and checked for accuracy.</p></li><li class="step reveal"><span class="step-n">04</span><div class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3 data-en="Delivery" data-ar="التسليم">Delivery</h3><p data-en="You receive ready-to-use files, and any detail that needs a touch-up gets fixed." data-ar="بتستلم ملفات جاهزة للاستخدام، وأي تفصيلة محتاجة تعديل بتتظبط.">You receive ready-to-use files, and any detail that needs a touch-up gets fixed.</p></li></ol>
     <div class="picker reveal" id="picker">
       <div class="picker-txt">
@@ -670,7 +728,7 @@ a.b .b-link{margin-top:auto}
 </section>
 <section id="skills">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">05 · SKILLS</span>
+    <div class="sec-head reveal"><span class="eyebrow">06 · SKILLS</span>
       <h2 data-en="Professional Skills" data-ar="المهارات المهنية">Professional Skills</h2>
       <p data-en="What I bring to every project" data-ar="ما أقدمه في كل مشروع">What I bring to every project</p>
     </div>
@@ -726,8 +784,15 @@ a.b .b-link{margin-top:auto}
 </section>
 <section class="alt" id="work">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">06 · WORK</span><h2 data-en="Selected Work" data-ar="أعمال مختارة">Selected Work</h2><p data-en="Real projects and writing, plus samples on request" data-ar="مشاريع وكتابات حقيقية، وعينات من الشغل عند الطلب">Real projects and writing, plus samples on request</p></div>
+    <div class="sec-head reveal"><span class="eyebrow">07 · WORK</span><h2 data-en="Selected Work" data-ar="أعمال مختارة">Selected Work</h2><p data-en="Real projects and writing, plus samples on request" data-ar="مشاريع وكتابات حقيقية، وعينات من الشغل عند الطلب">Real projects and writing, plus samples on request</p></div>
     <div class="bento">
+      <a class="b reveal" href="assets/invoice-template.xlsx" download>
+        <span class="b-tag">Template</span>
+        <h3 data-en="Invoice template (Excel)" data-ar="قالب فاتورة إكسل">Invoice template (Excel)</h3>
+        <p data-en="A ready invoice file with formulas and an instructions sheet. Free to download." data-ar="ملف فاتورة جاهز بالمعادلات وورقة تعليمات. مجاني للتنزيل.">A ready invoice file with formulas and an instructions sheet. Free to download.</p>
+        <span class="b-link" data-en="Download" data-ar="نزّل">Download</span>
+      </a>
+
       <a class="b b-big reveal" href="work/portfolio-website.html">
         <span class="b-tag">Web</span>
         <h3 data-en="This portfolio website" data-ar="موقع البورتفوليو ده">This portfolio website</h3>
@@ -764,9 +829,52 @@ a.b .b-link{margin-top:auto}
     </div>
   </div>
 </section>
+<section id="proof">
+  <div class="container">
+    <div class="proof-band reveal">
+      <div>
+        <h2 data-en="Want proof?" data-ar="عايز تشوف إثبات؟">Want proof?</h2>
+        <p data-en="The work is the proof: open the site, download the template and read the articles. Want a sample of your own task? Message me and I will prepare one." data-ar="الشغل نفسه هو الإثبات: افتح الموقع، نزّل القالب، واقرا المقالات. وعايز عيّنة على مهمتك؟ ابعتلي وأنا أجهزهالك.">The work is the proof: open the site, download the template and read the articles.</p>
+      </div>
+      <a class="btn btn-light" href="https://wa.me/201202463795?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%AC%D8%B1%D8%AC%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B9%D9%8A%D9%86%D8%A9%20%D8%B4%D8%BA%D9%84" target="_blank" rel="noopener" data-en="Ask for a sample" data-ar="اطلب عيّنة شغل">Ask for a sample</a>
+    </div>
+  </div>
+</section>
+<section class="alt" id="tools">
+  <div class="container">
+    <div class="sec-head reveal"><span class="eyebrow">08 · FREE TOOLS</span>
+      <h2 data-en="Free tools" data-ar="أدوات مجانية">Free tools</h2>
+      <p data-en="Things you can use right now, at no cost." data-ar="حاجات تقدر تستخدمها دلوقتي ببلاش.">Things you can use right now, at no cost.</p>
+    </div>
+    <div class="cards">
+      <a class="card tool-card reveal" href="assets/invoice-template.xlsx" download>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3 data-en="Invoice template (Excel)" data-ar="قالب فاتورة إكسل">Invoice template (Excel)</h3>
+        <p data-en="Ready file with formulas and an instructions sheet." data-ar="ملف جاهز بالمعادلات وورقة تعليمات.">Ready file with formulas and an instructions sheet.</p>
+      </a>
+      <a class="card tool-card reveal" href="blog/keyboard-shortcuts-save-time.html">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg></div>
+        <h3 data-en="Keyboard shortcuts" data-ar="اختصارات الكيبورد">Keyboard shortcuts</h3>
+        <p data-en="Shortcuts that cut mouse work in Windows and Office." data-ar="اختصارات بتقلل شغل الماوس في ويندوز والأوفيس.">Shortcuts that cut mouse work in Windows and Office.</p>
+      </a>
+      <div class="card tool-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3 data-en="Quick Excel file check" data-ar="فحص سريع لملف إكسل">Quick Excel file check</h3>
+        <p data-en="First-pass review of a file before we start." data-ar="مراجعة أولية للملف قبل ما نبدأ.">First-pass review of a file before we start.</p>
+        <span class="soon" data-en="Coming soon" data-ar="قريبًا">Coming soon</span>
+      </div>
+      <div class="card tool-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5m0 14h16"/><path d="M8 15l4-4 3 3 5-6"/></svg></div>
+        <h3 data-en="Free courses &amp; opportunities" data-ar="كورسات وفرص مجانية">Free courses &amp; opportunities</h3>
+        <p data-en="A checked list of free courses." data-ar="قائمة كورسات مجانية متأكد منها.">A checked list of free courses.</p>
+        <span class="soon" data-en="Coming soon" data-ar="قريبًا">Coming soon</span>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="experience">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">07 · EXPERIENCE</span>
+    <div class="sec-head reveal"><span class="eyebrow">09 · EXPERIENCE</span>
       <h2 data-en="Experience &amp; Journey" data-ar="الخبرة والمسيرة">Experience &amp; Journey</h2>
       <p data-en="My professional path so far" data-ar="مسيرتي المهنية حتى الآن">My professional path so far</p>
     </div>
@@ -786,7 +894,7 @@ a.b .b-link{margin-top:auto}
 </section>
 <section class="alt" id="blog">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">08 · BLOG</span>
+    <div class="sec-head reveal"><span class="eyebrow">10 · BLOG</span>
       <h2 data-en="Latest Articles" data-ar="أحدث المقالات">Latest Articles</h2>
       <p data-en="Practical guides on Excel, Word, AI tools and office work" data-ar="شروحات عملية عن إكسل ووورد وأدوات الذكاء الاصطناعي وشغل المكتب">Practical guides on Excel, Word, AI tools and office work</p>
     </div>
@@ -796,7 +904,7 @@ a.b .b-link{margin-top:auto}
 </section>
 <section id="faq">
   <div class="container narrow">
-    <div class="sec-head reveal"><span class="eyebrow">09 · FAQ</span><h2 data-en="Questions" data-ar="أسئلة شائعة">Questions</h2><p data-en="Short answers before you message me" data-ar="إجابات سريعة قبل ما تكلمني">Short answers before you message me</p></div>
+    <div class="sec-head reveal"><span class="eyebrow">11 · FAQ</span><h2 data-en="Questions" data-ar="أسئلة شائعة">Questions</h2><p data-en="Short answers before you message me" data-ar="إجابات سريعة قبل ما تكلمني">Short answers before you message me</p></div>
     <div class="faqs"><details class="faq reveal"><summary data-en="How is the price decided?" data-ar="السعر بيتحدد إزاي؟">How is the price decided?</summary><p data-en="It depends on the size and details of the task. You send what you need, I send a quote, and nothing starts before we agree on it." data-ar="بيعتمد على حجم المهمة وتفاصيلها. تبعتلي المطلوب، وأبعتلك عرض سعر، ومفيش شغل بيبدأ قبل ما نتفق عليه.">It depends on the size and details of the task. You send what you need, I send a quote, and nothing starts before we agree on it.</p></details><details class="faq reveal"><summary data-en="How long does a task take?" data-ar="المهمة بتاخد قد إيه؟">How long does a task take?</summary><p data-en="It depends on the task. I confirm the timeline with you in the quote, and I tell you early if a deadline looks tight." data-ar="بيعتمد على المهمة. بحدد معاك المدة في عرض السعر، وبقولك بدري لو الميعاد ضيق.">It depends on the task. I confirm the timeline with you in the quote, and I tell you early if a deadline looks tight.</p></details><details class="faq reveal"><summary data-en="What if I need changes?" data-ar="لو محتاج تعديلات؟">What if I need changes?</summary><p data-en="We agree on what is included before I start. If the delivered file does not match what we agreed, I fix it." data-ar="بنتفق على اللي هيتسلّم قبل ما أبدأ. لو الملف المسلّم مش مطابق للاتفاق، بصلّحه.">We agree on what is included before I start. If the delivered file does not match what we agreed, I fix it.</p></details><details class="faq reveal"><summary data-en="How does payment work?" data-ar="الدفع بيتم إزاي؟">How does payment work?</summary><p data-en="Payment method and timing are agreed in the quote, before I start." data-ar="طريقة الدفع وميعاده بنتفق عليهم في عرض السعر، قبل ما أبدأ.">Payment method and timing are agreed in the quote, before I start.</p></details><details class="faq reveal"><summary data-en="What do you need to get started?" data-ar="محتاج إيه عشان نبدأ؟">What do you need to get started?</summary><p data-en="A short description of the task, any files or examples you have, your deadline, and the language you want (Arabic, English or both)." data-ar="وصف مختصر للمهمة، وأي ملفات أو أمثلة معاك، والميعاد، واللغة المطلوبة (عربي أو إنجليزي أو الاتنين).">A short description of the task, any files or examples you have, your deadline, and the language you want (Arabic, English or both).</p></details><details class="faq reveal"><summary data-en="Which languages do you work in?" data-ar="بتشتغل بأنهي لغات؟">Which languages do you work in?</summary><p data-en="Arabic and English." data-ar="العربي والإنجليزي.">Arabic and English.</p></details><details class="faq reveal"><summary data-en="How do we communicate?" data-ar="بنتواصل إزاي؟">How do we communicate?</summary><p data-en="Mainly on WhatsApp. You can also use the contact form on this page." data-ar="أساسًا على واتساب. وتقدر كمان تستخدم فورم التواصل في الصفحة دي.">Mainly on WhatsApp. You can also use the contact form on this page.</p></details></div>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the price decided?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the size and details of the task. You send what you need, I send a quote, and nothing starts before we agree on it."}}, {"@type": "Question", "name": "How long does a task take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the task. I confirm the timeline with you in the quote, and I tell you early if a deadline looks tight."}}, {"@type": "Question", "name": "What if I need changes?", "acceptedAnswer": {"@type": "Answer", "text": "We agree on what is included before I start. If the delivered file does not match what we agreed, I fix it."}}, {"@type": "Question", "name": "How does payment work?", "acceptedAnswer": {"@type": "Answer", "text": "Payment method and timing are agreed in the quote, before I start."}}, {"@type": "Question", "name": "What do you need to get started?", "acceptedAnswer": {"@type": "Answer", "text": "A short description of the task, any files or examples you have, your deadline, and the language you want (Arabic, English or both)."}}, {"@type": "Question", "name": "Which languages do you work in?", "acceptedAnswer": {"@type": "Answer", "text": "Arabic and English."}}, {"@type": "Question", "name": "How do we communicate?", "acceptedAnswer": {"@type": "Answer", "text": "Mainly on WhatsApp. You can also use the contact form on this page."}}]}</script>
   </div>
@@ -810,7 +918,7 @@ a.b .b-link{margin-top:auto}
 </div>
 <section class="alt" id="contact">
   <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">10 · CONTACT</span>
+    <div class="sec-head reveal"><span class="eyebrow">12 · CONTACT</span>
       <h2 data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</h2>
       <p data-en="Let's connect and work together" data-ar="لنتواصل ونعمل معاً">Let's connect and work together</p>
     </div>
