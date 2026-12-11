@@ -890,6 +890,12 @@ a.b .b-link{margin-top:auto}
 
 <button id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>
+// Runs the decorative / non-critical setup after the page has loaded and the
+// main thread is idle, so it stays out of the load-critical window.
+function deferAfterLoad(fn){
+  function go(){ (window.requestIdleCallback || function(cb){ setTimeout(cb, 1); })(fn, { timeout: 1500 }); }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
+}
 var CONTACT_WA = '201202463795';
 var SUPA_URL = 'https://zimqgsyjmjruisymumxj.supabase.co/rest/v1/messages';
 var SUPA_KEY = 'sb_publishable_A7jDgXqhTQl2yM04znjGuQ_VFg2vErK';
@@ -1043,7 +1049,7 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
 });
 
 // Interactive particle background (hero) - lightweight, pauses off-screen
-(function(){
+deferAfterLoad(function(){
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var cv = document.getElementById('particles');
   if (!cv) return;
@@ -1117,10 +1123,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
   }).observe(cv);
   window.addEventListener('resize', function(){ resize(); init(); });
   resize(); init();
-})();
+});
 
 // 3D tilt on hero photo (fine pointers only)
-(function(){
+deferAfterLoad(function(){
   if (!window.matchMedia('(pointer: fine)').matches) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var photo = document.querySelector('.hero-photo');
@@ -1137,10 +1143,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
     photo.style.transform = 'perspective(900px) rotateX(0) rotateY(0)';
     if (ring) ring.style.animationPlayState = '';
   });
-})();
+});
 
 // Cursor-follow glow (desktop)
-(function(){
+deferAfterLoad(function(){
   if (!window.matchMedia('(pointer: fine)').matches) return;
   var g = document.getElementById('glow');
   var tx = -999, ty = -999, x = -999, y = -999;
@@ -1150,10 +1156,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
     g.style.left = x + 'px'; g.style.top = y + 'px';
     requestAnimationFrame(loop);
   })();
-})();
+});
 
 // Magnetic buttons (hero CTAs, desktop)
-(function(){
+deferAfterLoad(function(){
   if (!window.matchMedia('(pointer: fine)').matches) return;
   document.querySelectorAll('.btn').forEach(function(btn){
     btn.addEventListener('mousemove', function(e){
@@ -1164,7 +1170,7 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
     });
     btn.addEventListener('mouseleave', function(){ btn.style.transform = ''; });
   });
-})();
+});
 
 // Staggered reveal delays + card micro-tilt
 (function(){
@@ -1281,7 +1287,7 @@ var TERM_CMDS = {
 })();
 
 // Stats count-up
-(function(){
+deferAfterLoad(function(){
   var nums = document.querySelectorAll('.stat-num');
   if (!nums.length) return;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1301,7 +1307,7 @@ var TERM_CMDS = {
     });
   }, {threshold: .5});
   nums.forEach(function(n){ io.observe(n); });
-})();
+});
 
 // Pointer-tracking glow on cards and skill tiles
 document.querySelectorAll('.card,.sk').forEach(function(el){
