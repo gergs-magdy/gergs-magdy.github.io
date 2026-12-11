@@ -524,7 +524,7 @@ a.b .b-link{margin-top:auto}
       <span class="hero-badge" data-en="Welcome to my portfolio" data-ar="أهلاً بك في معرض أعمالي">Welcome to my portfolio</span>
       <h1><span data-en="Eng." data-ar="مهندس">Eng.</span> <span data-en="Gergs Magdy" data-ar="جرجس مجدي">Gergs Magdy</span><span class="sr-only"> | مهندس جرجس مجدي | IT Specialist, Excel &amp; Word, Data Entry</span></h1>
       <p class="sr-only" lang="ar">مهندس جرجس مجدي - أخصائي تكنولوجيا معلومات ومصمم جرافيك وأخصائي إدخال بيانات ومطور مواقع وتطبيقات في مصر</p>
-      <div class="hero-role"><span class="typed" id="typed"></span><span class="cursor">|</span></div>
+      <div class="hero-role"><span class="typed" id="typed">IT Specialist</span><span class="cursor">|</span></div>
       <p class="bio" data-en="IT Specialist &amp; Graphic Designer. Smart tech solutions, modern websites and apps, clean designs, and accurate data - delivered simply and professionally." data-ar="أخصائي تكنولوجيا معلومات ومصمم جرافيك. حلول تقنية ذكية، ومواقع وتطبيقات حديثة، وتصميمات نظيفة، وبيانات دقيقة - تُقدَّم ببساطة واحترافية.">IT Specialist &amp; Graphic Designer. Smart tech solutions, modern websites and apps, clean designs, and accurate data - delivered simply and professionally.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="https://wa.me/201202463795" target="_blank" rel="noopener">
@@ -550,7 +550,7 @@ a.b .b-link{margin-top:auto}
       </div>
       <div class="term reveal visible" dir="ltr">
         <div class="term-bar"><i></i><i></i><i></i></div>
-        <div class="term-body" id="termBody"><span id="termText"></span><div class="term-input-row" id="termRow"><span class="p">$</span><input id="termInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input" placeholder="help"><span class="term-cursor"></span></div></div>
+        <div class="term-body" id="termBody"><span id="termText"><span class="p">$ whoami</span><br>&gt; Eng. Gergs Magdy<br><span class="p">$ skills --list</span><br>&gt; IT Support - Graphic Design - Data Entry - Web &amp; Apps<br><span class="p">$ status</span><br>&gt; Available for new projects<br><span class="p">$ _</span></span><div class="term-input-row" id="termRow"><span class="p">$</span><input id="termInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input" placeholder="help"><span class="term-cursor"></span></div></div>
       </div>
     </div>
     <div class="hero-photo reveal visible">
@@ -562,10 +562,10 @@ a.b .b-link{margin-top:auto}
 
 <section class="stats-strip" id="stats">
   <div class="container stats reveal">
-    <div class="stat"><span class="stat-num" data-count="6" data-suffix="+">0+</span><span class="stat-label" data-en="Core Services" data-ar="خدمات أساسية">Core Services</span></div>
-    <div class="stat"><span class="stat-num" data-count="20" data-suffix="+">0+</span><span class="stat-label" data-en="Skills &amp; Tools" data-ar="مهارة وأداة">Skills &amp; Tools</span></div>
-    <div class="stat"><span class="stat-num" data-count="100" data-suffix="%">0%</span><span class="stat-label" data-en="Commitment" data-ar="التزام">Commitment</span></div>
-    <div class="stat"><span class="stat-num" data-count="24" data-suffix="/7">0/7</span><span class="stat-label" data-en="Support" data-ar="دعم متواصل">Support</span></div>
+    <div class="stat"><span class="stat-num" data-count="6" data-suffix="+">6+</span><span class="stat-label" data-en="Core Services" data-ar="خدمات أساسية">Core Services</span></div>
+    <div class="stat"><span class="stat-num" data-count="20" data-suffix="+">20+</span><span class="stat-label" data-en="Skills &amp; Tools" data-ar="مهارة وأداة">Skills &amp; Tools</span></div>
+    <div class="stat"><span class="stat-num" data-count="100" data-suffix="%">100%</span><span class="stat-label" data-en="Commitment" data-ar="التزام">Commitment</span></div>
+    <div class="stat"><span class="stat-num" data-count="24" data-suffix="/7">24/7</span><span class="stat-label" data-en="Support" data-ar="دعم متواصل">Support</span></div>
   </div>
 </section>
 
@@ -919,21 +919,49 @@ var ROLES = {
   en: ['IT Specialist','Graphic Designer','Data Entry Specialist','Web & App Developer'],
   ar: ['أخصائي تكنولوجيا معلومات','مصمم جرافيك','أخصائي إدخال بيانات','مطور مواقع وتطبيقات']
 };
-function applyLang(lang){
+function setLangText(el){
+  var v = el.getAttribute('data-' + LANG);
+  if (v !== null) el.innerHTML = v;
+}
+function setLangPlaceholder(el){
+  var v = el.getAttribute('data-' + LANG + '-ph');
+  if (v !== null) el.setAttribute('placeholder', v);
+}
+// Applies the language in small batches so no single task blocks the main thread.
+// Above-the-fold content (header, nav, hero) is applied synchronously first, so
+// nothing on screen is ever in the wrong language.
+function applyLangBatched(nodes, fn){
+  var i = 0, CHUNK = 40;
+  function step(){
+    var end = Math.min(i + CHUNK, nodes.length);
+    for (; i < end; i++) fn(nodes[i]);
+    if (i < nodes.length) (window.requestIdleCallback || function(cb){ setTimeout(cb, 16); })(step, { timeout: 300 });
+  }
+  step();
+}
+function applyLang(lang, opts){
+  opts = opts || {};
   LANG = lang;
   localStorage.setItem('gm-lang', lang);
   document.documentElement.setAttribute('lang', lang);
   document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
   document.getElementById('langToggle').textContent = lang === 'ar' ? 'EN' : 'ع';
   document.title = 'جرجس مجدي | Eng. Gergs Magdy | IT Specialist, Excel & Word Expert';
-  document.querySelectorAll('[data-en]').forEach(function(el){
-    var v = el.getAttribute('data-' + lang);
-    if (v !== null) el.innerHTML = v;
-  });
-  document.querySelectorAll('[data-en-ph]').forEach(function(el){
-    var v = el.getAttribute('data-' + lang + '-ph');
-    if (v !== null) el.setAttribute('placeholder', v);
-  });
+  var all = [].slice.call(document.querySelectorAll('[data-en]'));
+  var phs = [].slice.call(document.querySelectorAll('[data-en-ph]'));
+  if (opts.chunk){
+    var fold = [], rest = [];
+    all.forEach(function(el){
+      if (el.closest('.hero') || el.closest('header') || el.closest('.nav-links') || el.closest('.mobile-bar')) fold.push(el);
+      else rest.push(el);
+    });
+    fold.forEach(setLangText);
+    applyLangBatched(rest, setLangText);
+    applyLangBatched(phs, setLangPlaceholder);
+  } else {
+    all.forEach(setLangText);
+    phs.forEach(setLangPlaceholder);
+  }
   typeIdx = 0; typeChar = 0; typeDel = false;
 }
 document.getElementById('langToggle').addEventListener('click', function(){
@@ -955,7 +983,7 @@ var typedEl = document.getElementById('typed');
   }
   setTimeout(tick, typeDel ? 40 : 85);
 })();
-applyLang(LANG);
+applyLang(LANG, {chunk:true});
 
 // Mobile nav
 (function(){
@@ -1281,9 +1309,9 @@ var TERM_CMDS = {
       setTimeout(tick, 500);
     } else setTimeout(tick, 32);
   }
-  // start after load + idle so the typing loop stays out of the load-critical window
-  (function(){ function go(){ (window.requestIdleCallback || function(cb){ setTimeout(cb, 1); })(tick, { timeout: 1200 }); }
-    if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true }); })();
+  // The full transcript is in the HTML; this only replays it as a typing effect.
+  el.innerHTML = '';
+  tick();
 })();
 
 // Stats count-up
