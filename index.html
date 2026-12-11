@@ -1255,19 +1255,29 @@ var TERM_CMDS = {
       body.scrollTop = body.scrollHeight;
     });
   }
+  var live = null;
   function tick(){
     if (li >= lines.length){ done(); return; }
     var L = lines[li];
     ci++;
     var part = L.t.slice(0, ci);
-    el.innerHTML = out + (L.c ? '<span class="p">' + part + '</span>' : part);
+    if (!live){
+      el.innerHTML = out;
+      live = document.createElement('span');
+      if (L.c) live.className = 'p';
+      el.appendChild(live);
+    }
+    live.textContent = part;
     if (ci >= L.t.length){
       out += (L.c ? '<span class="p">' + L.t + '</span>' : L.t) + '<br>';
-      li++; ci = 0;
+      li++; ci = 0; live = null;
+      el.innerHTML = out;
       setTimeout(tick, 500);
     } else setTimeout(tick, 32);
   }
-  tick();
+  // start after load + idle so the typing loop stays out of the load-critical window
+  (function(){ function go(){ (window.requestIdleCallback || function(cb){ setTimeout(cb, 1); })(tick, { timeout: 1200 }); }
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true }); })();
 })();
 
 // Stats count-up
@@ -1340,6 +1350,6 @@ document.querySelectorAll('.card,.sk').forEach(function(el){
   ins.forEach(function(i){i.addEventListener('input',sum)});
 })();
 </script>
-<link rel="preconnect" href="https://gc.zgo.at"><link rel="preconnect" href="https://gergsmagdy.goatcounter.com"><script data-goatcounter="https://gergsmagdy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(function(){function load(){var s=document.createElement('script');s.async=true;s.setAttribute('data-goatcounter','https://gergsmagdy.goatcounter.com/count');s.src='https://gc.zgo.at/count.js';document.body.appendChild(s);}function later(){setTimeout(load,3000);}if(document.readyState==='complete')later();else window.addEventListener('load',later,{once:true});})();</script>
 </body>
 </html>
