@@ -9,3 +9,10 @@ html[lang=ar] .gm-service-links[lang=en],html[lang=en] .gm-service-links[lang=ar
 .gm-social-links a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--border);border-radius:12px;color:var(--text);background:var(--card)}
 .gm-social-links a:hover,.gm-social-links a:focus-visible{color:var(--primary);border-color:var(--primary)}
 .gm-social-links svg{width:20px;height:20px;fill:currentColor}
+
+/* named social profile links (visible text, not icons only) */
+.gm-social-text{margin:12px auto 0;max-width:48ch;padding-inline:1rem;font-size:.82rem;line-height:1.8;color:var(--text-light);text-align:center}
+.gm-social-text a{color:var(--text);text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
+.gm-social-text a:hover,.gm-social-text a:focus-visible{color:var(--primary)}
+.hero-social-text{margin-top:14px;text-align:start}
+@media(max-width:860px){.hero-social-text{text-align:center;margin-inline:auto}}
