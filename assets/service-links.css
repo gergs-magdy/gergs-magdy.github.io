@@ -1,0 +1,7 @@
+/* Contextual service navigation across the portfolio. */
+.gm-service-links{margin:1rem auto 0;padding:0 1rem;max-width:55rem}
+.gm-service-links ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem 1rem;list-style:none;margin:0;padding:0}
+.gm-service-links a{display:inline-block;color:var(--primary);padding:.18rem 0;text-decoration:underline;text-underline-offset:.16em}
+.gm-service-links a:hover,.gm-service-links a:focus-visible{color:var(--text)}
+.gm-service-links [aria-current=page]{font-weight:700}
+html[lang=ar] .gm-service-links[lang=en],html[lang=en] .gm-service-links[lang=ar]{display:none}
