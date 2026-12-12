@@ -5,3 +5,7 @@
 .gm-service-links a:hover,.gm-service-links a:focus-visible{color:var(--text)}
 .gm-service-links [aria-current=page]{font-weight:700}
 html[lang=ar] .gm-service-links[lang=en],html[lang=en] .gm-service-links[lang=ar]{display:none}
+.gm-social-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:14px auto 0;padding-inline:1rem}
+.gm-social-links a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--border);border-radius:12px;color:var(--text);background:var(--card)}
+.gm-social-links a:hover,.gm-social-links a:focus-visible{color:var(--primary);border-color:var(--primary)}
+.gm-social-links svg{width:20px;height:20px;fill:currentColor}
