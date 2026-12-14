@@ -1000,12 +1000,6 @@ a.b .b-link{margin-top:auto}
 <h3 data-ar="اختصارات الكيبورد" data-en="Keyboard shortcuts">اختصارات الكيبورد</h3>
 <p data-ar="اختصارات تقلل العمل بالماوس في ويندوز وأوفيس." data-en="Shortcuts that reduce mouse work in Windows and Office.">اختصارات تقلل العمل بالماوس في ويندوز وأوفيس.</p>
 </a>
-<div class="card tool-card reveal" data-defer-reveal="">
-<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4 19V5m0 14h16"></path><path d="M8 15l4-4 3 3 5-6"></path></svg></div>
-<h3 data-ar="فحص ملف وكورسات مجانية" data-en="File check &amp; free courses">فحص ملف وكورسات مجانية</h3>
-<p data-ar="فحص أولي لملف إكسل، وقائمة محدثة بالكورسات والفرص المجانية." data-en="An initial check of your Excel file, plus a verified list of free courses and opportunities.">فحص أولي لملف إكسل، وقائمة محدثة بالكورسات والفرص المجانية.</p>
-<span class="soon" data-ar="قريبًا" data-en="Coming soon">قريبًا</span>
-</div>
 </div>
 </div>
 </section>
@@ -1013,7 +1007,7 @@ a.b .b-link{margin-top:auto}
 <div class="container">
 <div class="sec-head reveal"><span class="eyebrow">09 · EXPERIENCE</span>
 <h2 data-ar="الخبرة والمسيرة" data-en="Experience &amp; Journey">الخبرة والمسيرة</h2>
-<p data-ar="مسيرتي المهنية حتى الآن" data-en="My professional path so far">مسيرتي المهنية حتى الآن</p>
+<p data-ar="التعليم والمؤهلات" data-en="Education and qualifications">التعليم والمؤهلات</p>
 </div>
 <div class="timeline">
 <div class="t-item reveal">
@@ -1169,6 +1163,8 @@ a.b .b-link{margin-top:auto}
 <input autocomplete="name" data-ar-ph="اكتب اسمك" data-en-ph="Enter your name" id="cf-name" maxlength="80" placeholder="اكتب اسمك" required="" type="text"/>
 <label data-ar="رسالتك" data-en="Your Message" for="cf-msg">رسالتك</label>
 <textarea data-ar-ph="كيف أقدر أساعدك؟" data-en-ph="How can I help you?" id="cf-msg" maxlength="2000" placeholder="كيف أقدر أساعدك؟" required="" rows="4"></textarea>
+<label data-ar="إيميل أو رقم للتواصل (اختياري)" data-en="Email or phone (optional)" for="cf-contact">إيميل أو رقم للتواصل (اختياري)</label>
+<input autocomplete="email" data-ar-ph="عشان أقدر أرد عليك" data-en-ph="So I can reply" id="cf-contact" maxlength="120" placeholder="عشان أقدر أرد عليك" type="text"/>
 <button class="btn btn-primary" id="cf-btn" type="submit">
 <svg fill="currentColor" viewbox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
 <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
@@ -1366,6 +1362,9 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
   var form = this;
   var name = document.getElementById('cf-name').value.trim().slice(0, 80);
   var msg = document.getElementById('cf-msg').value.trim().slice(0, 2000);
+  var cfEl = document.getElementById('cf-contact');
+  var contact = cfEl ? cfEl.value.trim().slice(0, 120) : '';
+  var msgFull = contact ? (msg + '\n' + (LANG === 'ar' ? 'للتواصل: ' : 'Contact: ') + contact) : msg;
   if (!name || !msg) return;
   var hp = document.getElementById('cf-site').value;
   var tooFast = (Date.now() - FORM_T0) < 3000;
@@ -1381,14 +1380,14 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
   status.textContent = LANG === 'ar' ? 'جاري الإرسال...' : 'Sending...';
   function openWA(){
     var text = (LANG === 'ar')
-      ? 'مرحباً، أنا ' + name + '.\n' + msg
-      : 'Hi, I am ' + name + '.\n' + msg;
+      ? 'مرحباً، أنا ' + name + '.\n' + msgFull
+      : 'Hi, I am ' + name + '.\n' + msgFull;
     window.open('https://wa.me/' + CONTACT_WA + '?text=' + encodeURIComponent(text), '_blank');
   }
   fetch(SUPA_URL, {
     method: 'POST',
     headers: {'Content-Type': 'application/json', 'apikey': SUPA_KEY, 'Authorization': 'Bearer ' + SUPA_KEY, 'Prefer': 'return=minimal'},
-    body: JSON.stringify({name: name, message: msg})
+    body: JSON.stringify({name: name, message: msgFull})
   }).then(function(r){
     if (r.ok) {
       status.className = 'cf-status ok';
